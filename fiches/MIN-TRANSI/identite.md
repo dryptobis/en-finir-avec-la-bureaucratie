@@ -18,7 +18,8 @@ rattachement:
 sources:
   - nom_officiel, siege, site_officiel, texte_fondateur, perimetre, statut_juridique: https://lannuaire.service-public.gouv.fr/gouvernement/05f90b6a-e3d9-4a41-a919-2e2f2d77e517
   - statut_juridique: https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?where=id%3D%2205f90b6a-e3d9-4a41-a919-2e2f2d77e517%22&limit=1
-  - siren, categorie_juridique, siege: https://annuaire-entreprises.data.gouv.fr/entreprise/110068012
+  - siren, siege: https://annuaire-entreprises.data.gouv.fr/entreprise/110068012
+  - categorie_juridique: https://api-avis-situation-sirene.insee.fr/identification/pdf/11006801200050
   - siren, categorie_juridique, siege: https://recherche-entreprises.api.gouv.fr/search?q=110068012
   - statut_juridique: https://www.insee.fr/fr/statistiques/fichier/2028129/cj_septembre_2022.xls
   - annee_creation: https://www.ecologie.gouv.fr/comite-histoire
@@ -26,6 +27,7 @@ sources:
 
 ## Notes
 
+- **categorie_juridique, page lisible** : l'avis de situation au répertoire Sirene de l'Insee pour le siège (SIRET 11006801200050, champ `siege.siret` de l'API), document PDF cité dans les sources, affiche en page 1 la catégorie juridique « 7113 - Ministère ». L'Annuaire des entreprises n'affiche que le libellé, sans le code.
 - **siren, categorie_juridique** : l'API Recherche d'entreprises donne, pour le SIREN 110068012, « MINISTERE DE LA TRANSITION ECOLOGIQUE, DE LA BIODIVERSITE ET DES NEGOCIATIONS INTERNATIONALES SUR LE CLIMAT ET LA NATURE », nature juridique 7113, unité active (`etat_administratif` = A), siège à l'hôtel de Roquelaure, 246 boulevard Saint-Germain, 75007 Paris. Les ministres délégués ont leurs propres SIREN (par exemple 933469322, « MINISTERE DELEGUE AUPRES MINISTERE TRANSITION ECOLOGIQUE, CHARGE DE LA TRANSITION ECOLOGIQUE »), non repris ici. Un ministère n'a pas de personnalité morale propre : la personne morale est l'État. La page annuaire-entreprises.data.gouv.fr/entreprise/110068012 renvoie une protection anti-robot aux agents : je ne l'ai pas contournée ; son adresse, formée avec le SIREN lu dans l'API, est citée pour le relecteur humain à côté de l'API (AGENT.md, règle 4).
 - **statut_juridique** : dans la nomenclature des catégories juridiques de l'INSEE (fichier `cj_septembre_2022.xls`, publié sur https://www.insee.fr/fr/information/2028129), le code 7113 est « Ministère », au niveau II 71 « Administration de l'état ». L'annuaire de l'administration classe l'entité en `type_organisme` « Administration centrale (ou Ministère) » (enregistrement de données ouvertes cité dans les sources, même identifiant que la page de l'annuaire).
 - **tutelle : aucun**. Un ministère n'est pas placé sous la tutelle d'un autre ministère : c'est une administration centrale de l'État dirigée par un membre du Gouvernement. Dans l'enregistrement de données ouvertes de l'annuaire, la hiérarchie du ministère compte 19 liens « Service Fils » et 2 liens « Autre hiérarchie », sans service parent. Les deux liens « Autre hiérarchie » renvoient tous deux à l'Inspection générale de l'environnement et du développement durable (IGEDD), classée « Conseil, comité, commission (organisme consultatif) » et rangée parmi les services du ministère sur la page de l'annuaire : ce n'est pas une autorité de tutelle.

@@ -7,7 +7,7 @@ siren: 194508552
 categorie_juridique: 7383
 statut_juridique: Établissement public à caractère scientifique, culturel et professionnel (EPSCP), sous statut d'université
 tutelle: introuvable
-texte_fondateur: Décret n° 66-235 du 14 avril 1966 constituant une université à Orléans ; Décret n° 70-1174 du 17 décembre 1970, art. 1 (érection en établissement public) ; Code de l'éducation, art. D. 711-1 (statut actuel)
+texte_fondateur: Décret n° 70-1174 du 17 décembre 1970, art. 1 (érection en établissement public) ; Code de l'éducation, art. D. 711-1 (statut actuel)
 texte_fondateur_url: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051247210
 annee_creation:
 siege: Orléans
@@ -21,7 +21,6 @@ sources:
   - siren: https://annuaire-entreprises.data.gouv.fr/entreprise/194508552
   - siren, categorie_juridique: https://recherche-entreprises.api.gouv.fr/search?q=194508552
   - siren, categorie_juridique: https://api-avis-situation-sirene.insee.fr/identification/pdf/19450855200016
-  - texte_fondateur: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000870246
   - texte_fondateur: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051247210
   - texte_fondateur, statut_juridique, perimetre: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051247194
   - statut_juridique, siege: https://hceres.fr/sites/default/files/media/publications/rapports_evaluations/pdf/C2023-EV-0450855K-DEE-ETAB230023463-RD.pdf

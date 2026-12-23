@@ -17,6 +17,7 @@ perimetre: inclus
 perimetre_motif: Établissement public d'enseignement supérieur agricole cité par le code rural et de la pêche maritime (art. D. 812-1, 12°) et opérateur de l'État du PLF 2027 (programme 142).
 rattachement:
 sources:
+  - texte_fondateur: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000214147
   - nom_officiel, sigle, statut_juridique, tutelle, annee_creation, siege, site_officiel: https://lannuaire.service-public.gouv.fr/gouvernement/394875b9-fc92-4509-850f-2f9410ac1d4c
   - nom_officiel, sigle, statut_juridique, tutelle, annee_creation, siege, site_officiel: https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?where=id%3D%22394875b9-fc92-4509-850f-2f9410ac1d4c%22&limit=1
   - nom_officiel, tutelle, texte_fondateur, perimetre: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054060176
@@ -39,3 +40,4 @@ sources:
 - **Lien avec une université** : l'école est associée à l'université de Strasbourg par le décret n° 2015-637 du 8 juin 2015 (JORFTEXT000030703302). Elle garde son propre SIREN.
 - **siren, categorie_juridique** : unité active dans Sirene, catégorie 7384, « Autre établissement public national d'enseignement ». Sirene la donne active depuis le 1er janvier 1978 ; cette date n'est pas reprise pour l'année de création. La page de l'Annuaire des entreprises, qui refuse l'accès automatique, n'a pas été ouverte : les valeurs ont été lues dans l'API Recherche d'entreprises et dans l'avis de situation.
 - **perimetre** : le jeu de données « PLF 2027 - Liste d'opérateurs par programme et ministère » (data.economie.gouv.fr) contient le SIREN de l'école, statut « EPA », catégorie « Ecoles d'enseignement supérieur agricole et vétérinaire », programme 142, ministère « Agriculture, agro-alimentaire et souveraineté alimentaire ». La catégorie a sa propre ligne dans la liste du projet (EESAV) ; l'école ne figure pas sous un autre identifiant.
+- **texte_fondateur** : le numéro, la date et l'objet du décret n° 66-260 sont aussi repris dans le premier visa de l'arrêté du 8 décembre 1999 (JORFTEXT000000214147, lu dans les données ouvertes de la DILA).

@@ -7,7 +7,7 @@ siren: aucun
 categorie_juridique: aucun
 statut_juridique: Institut au sens des articles L. 713-1 et L. 713-9 du code de l'éducation, composante de l'Université Paris-Saclay
 tutelle: aucun
-texte_fondateur: Décret du 20 mars 1970 portant création d'IUT à Orsay-I, Sceaux Marie-Curie et Villetaneuse
+texte_fondateur: Décret du 20 mars 1970 (création de l'IUT d'Orsay)
 texte_fondateur_url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000304040
 annee_creation: 1970
 siege: Gif-sur-Yvette

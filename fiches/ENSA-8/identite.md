@@ -18,6 +18,7 @@ perimetre: inclus
 perimetre_motif: École nationale supérieure d'architecture citée par le code de l'éducation (art. D. 752-5, 4°) et opérateur de l'État du PLF 2027 (programme 361).
 rattachement:
 sources:
+  - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000018049356
   - sigle, siren, siege, site_officiel: https://lannuaire.service-public.gouv.fr/gouvernement/d98162db-4eec-455d-9455-6aaa4b83fd9c
   - sigle, siren, siege, site_officiel: https://api-lannuaire.service-public.fr/api/explore/v2.1/catalog/datasets/api-lannuaire-administration/records?where=id%3D%22d98162db-4eec-455d-9455-6aaa4b83fd9c%22&limit=1
   - statut_juridique, tutelle: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036614885
@@ -39,3 +40,4 @@ sources:
 - **statut_juridique, tutelle** : article R. 752-2 du code de l'éducation (LEGIARTI000036614885, en vigueur depuis le 18 février 2018) : les écoles nationales supérieures d'architecture sont des établissements d'enseignement supérieur et de recherche « constitués sous la forme d'établissement public administratif » qui relèvent du ministre chargé de l'architecture, placés sous la tutelle conjointe de ce ministre et du ministre chargé de l'enseignement supérieur.
 - **siren, categorie_juridique** : unité active dans Sirene, catégorie 7384, « Autre établissement public national d'enseignement ». Sirene la donne active depuis le 28 juillet 1966 ; cette date n'est pas reprise pour l'année de création. La page de l'Annuaire des entreprises, qui refuse l'accès automatique, n'a pas été ouverte : les valeurs ont été lues dans l'API Recherche d'entreprises et dans l'avis de situation.
 - **perimetre** : le jeu de données « PLF 2027 - Liste d'opérateurs par programme et ministère » (data.economie.gouv.fr) contient le SIREN de l'école, statut « EPA », catégorie « Ecoles d'architecture - Ecoles nationales supérieures d'architecture », programme 361, ministère « Culture ». La catégorie a sa propre ligne dans la liste du projet (EAENS) ; l'école ne figure pas sous un autre identifiant.
+- **texte_fondateur, annee_creation** : le numéro, la date et l'objet du décret de création sont aussi repris dans les visas de l'arrêté du 24 janvier 2008 fixant les modalités d'exercice du contrôle financier de l'État sur les écoles nationales supérieures d'architecture (JORFTEXT000018049356, lu dans les données ouvertes de la DILA).

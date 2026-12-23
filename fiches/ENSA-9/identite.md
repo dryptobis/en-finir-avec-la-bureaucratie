@@ -18,6 +18,7 @@ perimetre: inclus
 perimetre_motif: Établissement public national d'enseignement supérieur, cité à l'article D. 752-5 (5°) du code de l'éducation et parmi les opérateurs de l'État du PLF 2027 (programme 361).
 rattachement:
 sources:
+  - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000018049356
   - nom_officiel, texte_fondateur, perimetre: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051115102
   - statut_juridique, tutelle, texte_fondateur: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036614885
   - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000519108
@@ -40,3 +41,4 @@ sources:
 - **siren, categorie_juridique** : unité active dans Sirene, catégorie 7384, « Autre établissement public national d'enseignement » (avis de situation, p. 1). La page de l'Annuaire des entreprises, qui refuse l'accès automatique, n'a pas été ouverte : les valeurs ont été lues dans l'API Recherche d'entreprises et dans l'avis de situation.
 - **perimetre** : le jeu de données « PLF 2027 - Liste d'opérateurs par programme et ministère » contient le SIREN 195903372, sous le libellé « ECOLE NATIONALE SUPERIEURE D ARCHITECTURE ET DE PAYSAGE DE LILLE », statut « EPA », programme 361, ministère « Culture ». La catégorie « Ecoles d'architecture - Ecoles nationales supérieures d'architecture » a sa propre fiche (EAENS).
 - **perimetre** (autre ligne de la liste) : la liste du projet contient deux lignes pour cette école : ENSA-9, issue de l'annuaire de l'administration, et ENSAP-LILLE (« Ecole nationale supérieure d'architecture et de paysage de Lille »), issue de la liste des ODAC 2023 de l'Insee, sans SIREN. Le rapprochement se fait par le nom : la fiche de l'annuaire porte le SIREN 195903372, dont la dénomination dans Sirene et dans le PLF 2027 est celle de la ligne ENSAP-LILLE.
+- **texte_fondateur, annee_creation** : le numéro, la date et l'objet du décret de création sont aussi repris dans les visas de l'arrêté du 24 janvier 2008 fixant les modalités d'exercice du contrôle financier de l'État sur les écoles nationales supérieures d'architecture (JORFTEXT000018049356, lu dans les données ouvertes de la DILA).

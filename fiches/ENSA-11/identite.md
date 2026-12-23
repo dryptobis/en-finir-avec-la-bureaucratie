@@ -18,6 +18,7 @@ perimetre: inclus
 perimetre_motif: Établissement public administratif national inscrit sur la liste des écoles nationales supérieures d'architecture du code de l'éducation (art. D. 752-5, 7°) et parmi les opérateurs de l'État du PLF 2027 (programme 361).
 rattachement:
 sources:
+  - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000018049356
   - nom_officiel, texte_fondateur, perimetre: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051115102
   - statut_juridique, tutelle, texte_fondateur: https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000036614885
   - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000697127
@@ -39,3 +40,4 @@ sources:
 - **statut_juridique, tutelle** : article R. 752-2 du code de l'éducation : « établissements d'enseignement supérieur et de recherche, constitués sous la forme d'établissement public administratif », « placés sous la tutelle conjointe » du ministre chargé de l'architecture et du ministre chargé de l'enseignement supérieur.
 - **siren, categorie_juridique** : unité active dans Sirene, catégorie 7384, « Autre établissement public national d'enseignement » (avis de situation, p. 1). La page de l'Annuaire des entreprises, qui refuse l'accès automatique, n'a pas été ouverte : les valeurs ont été lues dans l'API Recherche d'entreprises et dans l'avis de situation.
 - **perimetre** : le jeu de données « PLF 2027 - Liste d'opérateurs par programme et ministère » contient le SIREN 191302363, sous le libellé « ECOLE NATIONALE SUPERIEURE D ARCHITECTURE DE MARSEILLE », statut « EPA », programme 361, ministère « Culture ». La catégorie « Ecoles d'architecture - Ecoles nationales supérieures d'architecture » a sa propre fiche (EAENS) ; l'établissement ne figure pas sous un autre identifiant de la liste.
+- **texte_fondateur, annee_creation** : le numéro, la date et l'objet du décret de création sont aussi repris dans les visas de l'arrêté du 24 janvier 2008 fixant les modalités d'exercice du contrôle financier de l'État sur les écoles nationales supérieures d'architecture (JORFTEXT000018049356, lu dans les données ouvertes de la DILA).

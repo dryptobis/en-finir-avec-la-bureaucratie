@@ -7,7 +7,7 @@ siren: 199312380
 categorie_juridique: 7383
 statut_juridique: Établissement public à caractère scientifique, culturel et professionnel (EPSCP), université
 tutelle: introuvable
-texte_fondateur: Décret n° 70-1174 du 17 décembre 1970 portant érection en établissements publics à caractère scientifique et culturel d'universités et centres universitaires, art. 1er
+texte_fondateur: Décret n° 70-1174 du 17 décembre 1970, art. 1er
 texte_fondateur_url: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051247210
 annee_creation: 1971
 siege: Villetaneuse
@@ -36,7 +36,7 @@ sources:
 - **texte_fondateur** : lu dans les données ouvertes de la DILA (bases LEGI et JORF, état au 8 novembre 2026), Légifrance refusant l'accès automatique. Décret n° 70-1174 du 17 décembre 1970, art. 1er (LEGIARTI000051247210, version en vigueur depuis le 1er mars 2025) : « Sont érigés, à compter du 1er janvier 1971, en établissements publics à caractère scientifique et culturel, les universités et centres universitaires suivants : Universités d'Amiens, […] Paris-XII, XIII, […] ». Les statuts de l'université visent ce décret (p. 3 du PDF).
 - **annee_creation** : 1971, date d'effet du décret du 17 décembre 1970 et année donnée par l'université (« Depuis sa création en 1971 », page « Projet d'établissement »). Le communiqué de janvier 2020 indique que l'université « célèbre ses 50 ans cette année ».
 - **statut_juridique** : statuts, art. 1er (version du 14 juin 2024, p. 3 du PDF), et code de l'éducation, art. D. 711-1 (LEGIARTI000051247194, en vigueur depuis le 1er mars 2025), qui classe Paris-XIII parmi les EPSCP ayant le statut d'université.
-- **siege** : 99 avenue Jean-Baptiste Clément, Villetaneuse (statuts, p. 4 du PDF, annuaire et Sirene).
+- **siege** : 99 avenue Jean-Baptiste Clément, Villetaneuse (statuts, p. 4 du PDF, et Sirene). L'annuaire donne l'avenue et la commune, sans numéro.
 - **site_officiel** : adresse lue dans les mentions légales du site. L'annuaire donne l'ancienne adresse, https://www.univ-paris13.fr/, qui renvoie vers celle-ci.
 - **sigle** : l'annuaire n'en donne pas ; « USPN » figure au bas des pages du site de l'université.
 - **tutelle : introuvable.** Le décret de 1970 et les statuts de l'université ne désignent pas d'autorité de tutelle de l'établissement, et sa page de l'annuaire de l'administration n'en indique pas. L'article D. 711-1 du code de l'éducation le range parmi les universités sans mentionner de tutelle. Le PLF 2027 donne un rattachement budgétaire au ministère chargé de l'enseignement supérieur, qui n'est pas repris ici comme une tutelle.

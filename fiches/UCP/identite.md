@@ -14,7 +14,7 @@ annee_creation: 2019
 siege: Cergy
 site_officiel: https://www.cyu.fr
 perimetre: inclus
-perimetre_motif: Établissement public national d'enseignement supérieur, inscrit sur la liste des grands établissements du code de l'éducation (art. D. 711-3, 4-1°) et parmi les opérateurs de l'État du PLF 2027 (programme 150) ; il a succédé en 2019 à l'université de Cergy-Pontoise.
+perimetre_motif: Établissement public national d'enseignement supérieur, inscrit sur la liste des grands établissements du code de l'éducation (art. D. 711-3, 4-1°) et parmi les opérateurs de l'État du PLF 2027 (programme 150) ; créé en 2019, il a succédé au 1er janvier 2020 à l'université de Cergy-Pontoise.
 rattachement:
 sources:
   - siege: https://lannuaire.service-public.gouv.fr/gouvernement/f3b207d5-621c-499e-8c28-c9cbf7e1a8fa
@@ -33,7 +33,7 @@ sources:
 
 ## Notes
 
-- **nom_officiel** : la liste du projet et l'annuaire de l'administration emploient encore « Université de Cergy-Pontoise ». Cet établissement a été remplacé par CY Cergy Paris Université au 1er novembre 2019. La page de l'annuaire porte l'ancien nom, mais ses liens (organigramme sur cyu.fr, page « CYCergyParisUniversite ») et son adresse sont ceux de l'établissement actuel : la fiche décrit donc celui-ci.
+- **nom_officiel** : la liste du projet et l'annuaire de l'administration emploient encore « Université de Cergy-Pontoise ». CY Cergy Paris Université, créée au 1er novembre 2019, a succédé à cet établissement au 1er janvier 2020 : c'est la date d'entrée en vigueur des articles 3 et 16 du décret n° 2019-1095 (reprise des activités, abrogation du décret de 1991), fixée par son article 17. La page de l'annuaire porte l'ancien nom, mais ses liens (organigramme sur cyu.fr, page « CYCergyParisUniversite ») et son adresse sont ceux de l'établissement actuel : la fiche décrit donc celui-ci.
 - **perimetre** : « inclus » et non « disparue », car la ligne de la liste renvoie à la page d'annuaire de l'établissement actuel, et celui-ci ne figure pas sous un autre identifiant de la liste. Le décret n° 2019-1095, dans sa version d'origine (JORFTEXT000039287925), dispose que CY Cergy Paris Université « assure l'ensemble des activités de l'université de Cergy-Pontoise » (art. 3) et abroge le décret n° 91-708 du 22 juillet 1991 portant création et organisation provisoire de l'université de Cergy-Pontoise (art. 16). Le jeu de données « PLF 2027 - Liste d'opérateurs par programme et ministère » (data.economie.gouv.fr) contient le SIREN 130025976, sous le libellé « CY CERGY PARIS UNIVERSITE - établissement public expérimental », catégorie « Universités et assimilés », programme 150. La catégorie a sa propre fiche (UNIVERSI).
 - **texte_fondateur** : lu dans les données ouvertes de la DILA (bases LEGI et JORF, état au 8 novembre 2026), Légifrance refusant l'accès automatique. Décret n° 2019-1095 du 28 octobre 2019 (LEGITEXT000039289055), art. 1er en vigueur depuis le 20 février 2025 (LEGIARTI000051202732).
 - **statut_juridique** : article 1er en vigueur du décret. L'établissement a été créé comme EPSCP expérimental ; le décret n° 2025-143 du 17 février 2025 (JORFTEXT000051194302, art. 3) en a fait un grand établissement au sens de l'article L. 717-1 du code de l'éducation. Il figure à l'article D. 711-3 de ce code (LEGIARTI000052219585). Le PLF 2027 garde la mention « établissement public expérimental ».

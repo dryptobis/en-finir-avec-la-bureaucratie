@@ -7,7 +7,7 @@ siren: 196604375
 categorie_juridique: 7383
 statut_juridique: Établissement public à caractère scientifique, culturel et professionnel (EPSCP), université
 tutelle: introuvable
-texte_fondateur: Décret n° 79-149 du 22 février 1979 portant transformation en université du centre universitaire de Perpignan
+texte_fondateur: Décret n° 79-149 du 22 février 1979 (« Centre universitaire de Perpignan »)
 texte_fondateur_url: https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000702313
 annee_creation: 1979
 siege: Perpignan
@@ -29,7 +29,7 @@ sources:
 
 ## Notes
 
-- **texte_fondateur** : lu dans les données ouvertes de la DILA (bases LEGI et JORF, état au 8 novembre 2026), Légifrance refusant l'accès automatique. Décret n° 79-149 du 22 février 1979, publié au Journal officiel du 24 février 1979 (JORFTEXT000000702313). La base ne donne que l'intitulé (« CENTRE UNIVERSITAIRE DE PERPIGNAN ») et le résumé (« PORTANT TRANSFORMATION EN UNIVERSITE DU CENTRE UNIVERSITAIRE DE PERPIGNAN »), réunis dans la fiche ; le texte des articles n'y figure pas.
+- **texte_fondateur** : lu dans les données ouvertes de la DILA (bases LEGI et JORF, état au 8 novembre 2026), Légifrance refusant l'accès automatique. Décret n° 79-149 du 22 février 1979, publié au Journal officiel du 24 février 1979 (JORFTEXT000000702313). La fiche reprend l'intitulé affiché par Légifrance (« CENTRE UNIVERSITAIRE DE PERPIGNAN »). La base JORF y ajoute un résumé, que la page publique n'affiche pas : « PORTANT TRANSFORMATION EN UNIVERSITE DU CENTRE UNIVERSITAIRE DE PERPIGNAN ». Le texte des articles n'y figure pas.
 - **annee_creation** : 1979, année du décret de transformation en université. L'établissement prolonge le centre universitaire de Perpignan, érigé en établissement public à caractère scientifique et culturel à compter du 1er janvier 1971 par le décret n° 70-1174 du 17 décembre 1970, art. 1er (LEGIARTI000051247210, en vigueur, « Centres universitaires d'Angers, Chambéry, Le Mans, Perpignan, Toulon »). Le site de l'université évoque une université fondée à Perpignan en 1350, supprimée sous la Convention, et un retour de l'enseignement supérieur en 1957. Sirene indique le 1er mars 1983 comme date de début d'activité ; cette date n'est pas reprise.
 - **statut_juridique** : statuts de l'université, art. 1er (version du 15 novembre 2024, p. 3 du PDF), et code de l'éducation, art. D. 711-1 (LEGIARTI000051247194, en vigueur depuis le 1er mars 2025), qui classe Perpignan parmi les établissements publics à caractère scientifique, culturel et professionnel ayant le statut d'université.
 - **sigle, siege** : statuts, art. 1er (« Son siège est situé à Perpignan », « Son acronyme est « UPVD » ») ; 52 avenue Paul-Alduy selon l'annuaire et Sirene.

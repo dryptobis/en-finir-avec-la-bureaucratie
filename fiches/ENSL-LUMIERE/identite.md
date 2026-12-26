@@ -10,7 +10,7 @@ tutelle:
   - Ministre chargé de l'enseignement supérieur
 texte_fondateur: Décret n° 91-602 du 27 juin 1991 relatif à l'Ecole nationale supérieure Louis-Lumière, art. 1er
 texte_fondateur_url: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032627046
-annee_creation: 1991
+annee_creation: 1926
 siege: Saint-Denis
 site_officiel: https://www.ens-louis-lumiere.fr/
 perimetre: inclus
@@ -18,7 +18,7 @@ perimetre_motif: Établissement public national d'enseignement supérieur (décr
 rattachement:
 sources:
   - nom_officiel, statut_juridique, tutelle, texte_fondateur, siege, perimetre: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000032627046
-  - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006077741
+  - texte_fondateur: https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006077741
   - annee_creation: https://www.ens-louis-lumiere.fr/lecole/histoire/
   - siege, site_officiel: https://www.ens-louis-lumiere.fr/
   - siren, perimetre: https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/plf-2027-liste-d-operateurs-par-programme-et-ministere/records?where=siren%3D197506611
@@ -30,7 +30,7 @@ sources:
 ## Notes
 
 - **texte_fondateur** : décret n° 91-602 du 27 juin 1991 (LEGITEXT000006077741), article 1er en vigueur depuis le 4 juin 2016 (LEGIARTI000032627046), lu dans les données ouvertes de la DILA (bases LEGI et JORF, état au 8 novembre 2026), Légifrance refusant l'accès automatique.
-- **annee_creation** : 1991, année du décret qui fixe le statut d'établissement public de l'école ; la page « Histoire » de son site date aussi de 1991 le « Statut d'École nationale supérieure ». L'école est plus ancienne : son site et le Hcéres (rapport publié en 2025, p. 7) la disent créée en 1926. Selon ce rapport, elle s'appelait d'abord « École technique de photographie et de cinéma » et porte son nom actuel depuis 1991. Sirene donne le 1er mai 1965 comme début d'activité ; cette date n'est pas reprise.
+- **annee_creation** : 1926, année d'ouverture de l'école : la page « Histoire » de son site place l'ouverture en « 1926-1927 », avec des premiers cours annoncés pour le 15 novembre 1926, et le Hcéres (rapport publié en 2025, p. 7) la dit créée en 1926. La même page date de 1991 le « Statut d'École nationale supérieure » : le décret de 1991 fixe le statut d'établissement public, il ne crée pas l'école. Selon ce rapport, elle s'appelait d'abord « École technique de photographie et de cinéma » et porte son nom actuel depuis 1991. Sirene donne le 1er mai 1965 comme début d'activité ; cette date n'est pas reprise.
 - **statut_juridique, tutelle** : article 1er : « un établissement public national à caractère administratif doté de la personnalité morale et de l'autonomie financière », « placée sous la tutelle du ministre chargé de l'enseignement supérieur ».
 - **sigle** : laissé vide. Le décret et Sirene n'en donnent pas ; le site de l'école emploie la forme abrégée « ENS Louis-Lumière ».
 - **siege** : Saint-Denis selon l'article 1er en vigueur, le site de l'école et Sirene ; le décret d'origine fixait le siège à Marne-la-Vallée.

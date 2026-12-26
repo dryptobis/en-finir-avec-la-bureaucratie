@@ -10,7 +10,7 @@ tutelle:
   - Ministre chargé de l'enseignement supérieur
 texte_fondateur: Décret n° 91-601 du 27 juin 1991 relatif à l'Ecole nationale supérieure des arts et techniques du théâtre, art. 1er
 texte_fondateur_url: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000034763177
-annee_creation: 1991
+annee_creation: 1941
 siege: Lyon
 site_officiel: https://www.ensatt.fr/
 perimetre: inclus
@@ -18,7 +18,7 @@ perimetre_motif: Établissement public national d'enseignement supérieur (décr
 rattachement:
 sources:
   - nom_officiel, statut_juridique, tutelle, texte_fondateur, siege, perimetre: https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000034763177
-  - texte_fondateur, annee_creation: https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006077743
+  - texte_fondateur: https://www.legifrance.gouv.fr/loda/id/LEGITEXT000006077743
   - annee_creation: https://www.hceres.fr/sites/default/files/media/publications/depot-evaluations/A2016-EV-0693735K-S1S1160010567-010376-RD.pdf
   - nom_officiel, sigle, siege, site_officiel: https://www.ensatt.fr/
   - siren, perimetre: https://data.economie.gouv.fr/api/explore/v2.1/catalog/datasets/plf-2027-liste-d-operateurs-par-programme-et-ministere/records?where=siren%3D197507734
@@ -30,7 +30,7 @@ sources:
 ## Notes
 
 - **texte_fondateur** : décret n° 91-601 du 27 juin 1991 (LEGITEXT000006077743), article 1er en vigueur depuis le 12 mai 2017 (LEGIARTI000034763177), lu dans les données ouvertes de la DILA (bases LEGI et JORF, état au 8 novembre 2026), Légifrance refusant l'accès automatique.
-- **annee_creation** : 1991, année du décret qui fixe le statut d'établissement public de l'école, confirmée par le rapport d'évaluation du Hcéres (campagne 2014-2015, p. 5 du PDF), selon lequel l'école « a obtenu en 1991 le statut d'établissement public à caractère administratif ». Le même rapport fait remonter l'école à un centre de formation professionnelle du spectacle créé en 1941 à Paris, installé rue Blanche en 1944. Sirene donne le 1er mai 1965 comme début d'activité ; cette date n'est pas reprise.
+- **annee_creation** : 1941, selon le rapport d'évaluation du Hcéres (campagne 2014-2015), qui dit l'école « conçue initialement comme un centre de formation professionnelle du spectacle et créée en 1941 » et parle, p. 27, de « sa création en 1941 ». Le même rapport (p. 5 du PDF) indique qu'elle « a obtenu en 1991 le statut d'établissement public à caractère administratif » : le décret de 1991 fixe ce statut, il ne crée pas l'école. Sirene donne le 1er mai 1965 comme début d'activité ; cette date n'est pas reprise.
 - **statut_juridique, tutelle** : article 1er : « un établissement public national à caractère administratif doté de la personnalité morale et de l'autonomie financière », « placée sous la tutelle du ministre chargé de l'enseignement supérieur ». Le même article dit que l'école « participe au réseau des écoles placées sous la tutelle du ministre chargé de la culture », sans placer l'école elle-même sous cette tutelle.
 - **siege** : Lyon selon l'article 1er en vigueur, le site de l'école et Sirene ; le décret d'origine (JORFTEXT000000721159) fixait le siège à Paris.
 - **perimetre** : le jeu de données « PLF 2027 - Liste d'opérateurs par programme et ministère » contient le SIREN 197507734, statut « EPA », catégorie « Autres opérateurs d'enseignement supérieur et de recherche », programme 150. Cette catégorie a sa propre fiche (AOESR) ; l'école ne figure pas sous un autre identifiant de la liste.

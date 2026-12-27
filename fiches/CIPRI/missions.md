@@ -10,7 +10,7 @@ sources:
 
 ## Synthèse
 
-La mission du comité interministériel pour la reconstruction des îles de Saint-Barthélemy et de Saint-Martin est fixée par l'article 1er du décret n° 2017-1335 du 12 septembre 2017. Le comité définit, anime et coordonne la politique du Gouvernement pour la reconstruction des deux îles après les événements climatiques de septembre 2017. Il est présidé par le Premier ministre (article 2). Depuis le 12 janvier 2025, le ministre chargé des outre-mer prépare ses délibérations et veille à l'exécution de ses décisions (article 3).
+La mission du comité interministériel pour la reconstruction des îles de Saint-Barthélemy et de Saint-Martin est fixée par l'article 1er du décret n° 2017-1335 du 12 septembre 2017. Le comité définit, anime et coordonne la politique du Gouvernement pour la reconstruction des deux îles après les événements climatiques de septembre 2017. Il est présidé par le Premier ministre (article 2). Le ministre chargé des outre-mer prépare ses délibérations et veille à l'exécution de ses décisions (article 3).
 
 ## Détail
 

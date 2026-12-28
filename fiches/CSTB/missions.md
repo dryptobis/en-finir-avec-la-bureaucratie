@@ -9,11 +9,12 @@ sources:
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049782450
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000043827676
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044509044
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000049782456
 ---
 
 ## Synthèse
 
-Les missions du Centre scientifique et technique du bâtiment sont fixées par l'article L. 121-1 du code de la construction et de l'habitation, en vigueur depuis le 1er juillet 2021. L'établissement mène ou fait mener des recherches liées aux politiques publiques de la construction et de l'habitat, et apporte son concours aux services des ministères. L'article R. 121-1 détaille ces missions d'intérêt général et y ajoute des prestations pour les tiers qui le sollicitent. D'autres articles du même code lui confient des tâches précises : un logiciel de calcul thermique, l'instruction d'agréments, le suivi de diagnostics.
+Les missions du Centre scientifique et technique du bâtiment sont fixées par l'article L. 121-1 du code de la construction et de l'habitation, en vigueur depuis le 1er juillet 2021. L'établissement mène ou fait mener des recherches liées aux politiques publiques de la construction et de l'habitat, et apporte son concours aux services des ministères. L'article R. 121-1 détaille ces missions d'intérêt général et y ajoute des prestations pour les tiers qui le sollicitent. D'autres articles du même code lui confient des tâches précises : un logiciel de calcul thermique, l'instruction d'agréments, le suivi de diagnostics. Il instruit aussi les rapports de contrôle des organismes de qualification agréés (article D. 125-47).
 
 ## Détail
 
@@ -32,6 +33,7 @@ Les missions du Centre scientifique et technique du bâtiment sont fixées par l
 | CSTB-M11 | Instruire les dossiers de demande d'agrément des organismes de qualification et rapporter la synthèse de l'instruction à la commission instituée par l'article D. 125-45 ; les ministres peuvent décider de confier à d'autres organismes l'instruction de certaines de ces demandes | Code de la construction et de l'habitation, art. D. 125-44, I | source 4 |
 | CSTB-M12 | Recevoir des maîtres d'ouvrage les diagnostics et les formulaires de récolement relatifs aux travaux de démolition ou de rénovation significative, et présenter chaque année au ministre chargé de la construction un rapport sur l'application de ces règles | Code de la construction et de l'habitation, art. R. 126-14-1 | source 5 |
 | CSTB-M13 | Mission facultative : dans le cadre des contrôles du ministre chargé de la construction, pouvoir se voir confier la réalisation d'une vérification approfondie du contenu d'une déclaration environnementale | Code de la construction et de l'habitation, art. R. 171-22, al. 2 | source 6 |
+| CSTB-M14 | Comme organisme d'instruction désigné par l'article D. 125-44 : instruire les rapports de contrôle sur site des organismes de qualification et, le cas échéant, les projets de plan d'actions correctives et les observations de l'organisme contrôlé, puis présenter ses conclusions à la commission d'agrément | Code de la construction et de l'habitation, art. D. 125-47, I | source 7 |
 
 ## Points à vérifier
 
@@ -41,3 +43,4 @@ Les missions du Centre scientifique et technique du bâtiment sont fixées par l
 - **Recoupements** : les M4 et M5 précisent les M1 et M2.
 - **Statut des lignes** : la M10 est exercée « parallèlement » aux missions d'intérêt général.
 - **Non repris en ligne séparée** : le rapport annuel d'activité (article L. 121-4), la publication facultative d'informations sur les déchets avec l'accord du maître d'ouvrage (article D. 126-14-2) et l'organisation de l'établissement. D'autres codes et arrêtés peuvent lui confier des tâches particulières ; ils n'ont pas tous été recherchés.
+- **M14** : elle complète la M11 et vaut, comme elle, sauf si les ministres confient l'instruction à un autre organisme.

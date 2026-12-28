@@ -10,11 +10,12 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000046031809
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052991420
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006254156
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030422194
 ---
 
 ## Synthèse
 
-La direction générale du travail a été créée par le décret n° 2006-1033 du 22 août 2006, qui la place sous l'autorité du ministre chargé du travail sans détailler ses missions dans sa version en vigueur. Celles-ci se lisent d'abord dans les articles R. 8121-13 et R. 8121-14 du code du travail, qui en font l'autorité centrale de l'inspection du travail et la chargent de déterminer les orientations de la politique du travail. L'arrêté du 4 juillet 2022, qui organise la direction générale, répartit entre ses sous-directions l'élaboration des règles sur les relations du travail, le dialogue social et les conditions de travail.
+La direction générale du travail a été créée par le décret n° 2006-1033 du 22 août 2006, qui la place sous l'autorité du ministre chargé du travail sans détailler ses missions dans sa version en vigueur. Celles-ci se lisent d'abord dans les articles R. 8121-13 et R. 8121-14 du code du travail, qui en font l'autorité centrale de l'inspection du travail et la chargent de déterminer les orientations de la politique du travail. L'arrêté du 4 juillet 2022, qui organise la direction générale, répartit entre ses sous-directions l'élaboration des règles sur les relations du travail, le dialogue social et les conditions de travail. Le code du travail lui confie aussi, par un bureau de liaison, le contrôle du détachement de salariés et la coopération avec les autres Etats membres.
 
 ## Détail
 
@@ -36,6 +37,8 @@ La direction générale du travail a été créée par le décret n° 2006-1033 
 | DGT-M14 | Par la sous-direction des conditions de travail, de la santé et de la sécurité au travail, concevoir la politique en matière d'amélioration des conditions de travail, de prévention et de protection des travailleurs contre les risques professionnels et de lutte contre les accidents du travail et les maladies professionnelles, et veiller à sa mise en œuvre | Arrêté du 4 juillet 2022, art. 4, al. 1 | source 5 |
 | DGT-M15 | Par la sous-direction des conditions de travail, de la santé et de la sécurité au travail, élaborer les orientations et les règles relatives aux missions, au fonctionnement et à l'organisation des services de prévention et de santé au travail | Arrêté du 4 juillet 2022, art. 4, al. 8 | source 5 |
 | DGT-M16 | Par la sous-direction de l'animation territoriale du système d'inspection du travail, élaborer la réglementation relative à la protection des salariés investis de fonctions représentatives ou d'intérêt général et veiller à sa mise en œuvre | Arrêté du 4 juillet 2022, art. 5, al. 7 | source 6 |
+| DGT-M17 | Par le bureau de liaison de la direction générale : assurer la surveillance et le contrôle des conditions de travail et d'emploi des salariés détachés et la coopération avec les administrations des autres Etats membres ; répondre à leurs demandes d'information et leur signaler les éventuels manquements de l'entreprise | Code du travail, art. R. 1263-10 | source 8 |
+| DGT-M18 | Par la sous-direction des conditions de travail, de la santé et de la sécurité au travail : conduire, avec les autres ministères compétents, des travaux de veille et de surveillance du marché des machines et des équipements de protection individuelle | Arrêté du 4 juillet 2022, art. 4 | source 5 |
 
 ## Points à vérifier
 
@@ -45,3 +48,4 @@ La direction générale du travail a été créée par le décret n° 2006-1033 
 - **Recoupements** : la fin de l'article 5 de l'arrêté et l'article R. 8121-15 du code du travail confient des contrôles et un appui au groupe national de veille, d'appui et de contrôle, ce qui recoupe la M9. L'animation de l'inspection du travail (article 5 de l'arrêté) recoupe les M2 à M8.
 - **Non repris en ligne séparée** : le détail des règles élaborées par chaque sous-direction, le dépôt et la publication des accords, la répartition des sièges de conseillers prud'hommes, la réglementation européenne, le secrétariat de commissions et de conseils, les systèmes d'information et les tutelles, dont celles de l'Agence nationale pour l'amélioration des conditions de travail et des caisses de congés payés (articles 2 à 5 de l'arrêté).
 - **Modifications après le 8 novembre 2026** : une recherche en ligne le 27 décembre 2026 n'a pas trouvé de texte plus récent modifiant l'article cité ; Légifrance n'a pas pu être consulté pour le confirmer.
+- **M17 à M18** : les missions du bureau de liaison sont assurées par le groupe national de veille, d'appui et de contrôle (arrêté du 4 juillet 2022, art. 5, source 6).

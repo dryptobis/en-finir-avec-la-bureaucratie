@@ -10,11 +10,12 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043020130
   - https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055194629
   - https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000055194628
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000050496868
 ---
 
 ## Synthèse
 
-Les missions de la direction de la jeunesse, de l'éducation populaire et de la vie associative sont fixées par l'article 10-2 du décret n° 2014-133 du 17 février 2014, dans sa version en vigueur depuis le 5 novembre 2025. La direction fait partie de l'administration centrale au titre du ministère chargé de la jeunesse (article 1er). Elle élabore, coordonne et évalue les politiques en faveur de la jeunesse, de l'engagement, de l'éducation populaire et de la vie associative. L'article lui confie notamment la réglementation de l'accueil des mineurs hors du domicile parental, le cadre juridique du service civique et la gestion nationale de la réserve civique. L'arrêté du 17 février 2014 qui organise l'administration centrale, modifié en dernier lieu par l'arrêté du 2 décembre 2026, précise des missions confiées à ses sous-directions, comme la réception des signalements d'évènements graves dans les accueils collectifs de mineurs.
+Les missions de la direction de la jeunesse, de l'éducation populaire et de la vie associative sont fixées par l'article 10-2 du décret n° 2014-133 du 17 février 2014, dans sa version en vigueur depuis le 5 novembre 2025. La direction fait partie de l'administration centrale au titre du ministère chargé de la jeunesse (article 1er). Elle élabore, coordonne et évalue les politiques en faveur de la jeunesse, de l'engagement, de l'éducation populaire et de la vie associative. L'article lui confie notamment la réglementation de l'accueil des mineurs hors du domicile parental, le cadre juridique du service civique et la gestion nationale de la réserve civique. L'arrêté du 17 février 2014 qui organise l'administration centrale, modifié en dernier lieu par l'arrêté du 2 décembre 2026, précise des missions confiées à ses sous-directions, comme la réception des signalements d'évènements graves dans les accueils collectifs de mineurs. Son directeur exerce aussi les fonctions de délégué interministériel à la jeunesse (décret n° 82-367 du 30 avril 1982).
 
 ## Détail
 
@@ -48,6 +49,7 @@ Les missions de la direction de la jeunesse, de l'éducation populaire et de la 
 | DJEPVA-M26 | Par la sous-direction de l'éducation populaire et de la protection des mineurs : proposer au ministre la liste des organismes de formation susceptibles de bénéficier d'une habilitation conformément aux dispositions du code de l'action sociale et des familles | Arrêté du 17 février 2014 (organisation de l'administration centrale des ministères de l'éducation nationale et de l'enseignement supérieur), art. 52-7 | source 5 |
 | DJEPVA-M27 | Par la sous-direction de l'éducation populaire et de la protection des mineurs : assurer le secrétariat du Conseil national de l'éducation populaire et de la jeunesse | Arrêté du 17 février 2014 (organisation de l'administration centrale des ministères de l'éducation nationale et de l'enseignement supérieur), art. 52-7 | source 5 |
 | DJEPVA-M28 | Par la sous-direction de l'éducation populaire et de la protection des mineurs : assurer, au niveau national, la réception des signalements d'évènements graves intervenus dans les accueils collectifs de mineurs ; appuyer et coordonner l'action des services déconcentrés en matière d'enquêtes et de police administratives ; concevoir et mettre en œuvre une démarche de prévention et de lutte contre toutes les formes de violence et de dérives dans ces accueils | Arrêté du 17 février 2014 (organisation de l'administration centrale des ministères de l'éducation nationale et de l'enseignement supérieur), art. 52-7 (tirets ajoutés par l'arrêté du 2 décembre 2026, art. 4) | source 6 |
+| DJEPVA-M29 | Directeur, qui exerce les fonctions de délégué interministériel à la jeunesse : assurer la préparation des délibérations et le suivi des décisions du comité interministériel de la jeunesse ; coordonner la mise en œuvre des actions menées par les différents ministères en faveur des jeunes | Décret n° 82-367 du 30 avril 1982, art. 3-1 | source 8 |
 
 ## Points à vérifier
 

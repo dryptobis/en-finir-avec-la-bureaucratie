@@ -14,11 +14,12 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047770670
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047766140
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052117733
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054836527
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de la police nationale se lisent dans le décret n° 2013-728 du 12 août 2013, qui organise l'administration centrale du ministère de l'intérieur. L'article 6 ne donne pas de liste de missions : il charge le directeur général de diriger les activités des directions et services qu'il énumère. Les articles 18 à 23 fixent ensuite les missions des principales directions : ressources humaines, formation, protection, police aux frontières, sécurité publique, renseignement territorial, police judiciaire, compagnies républicaines de sécurité, inspection générale et coopération internationale. La direction de la coopération internationale de sécurité est dirigée conjointement avec le directeur général de la gendarmerie nationale.
+Les missions de la direction générale de la police nationale se lisent dans le décret n° 2013-728 du 12 août 2013, qui organise l'administration centrale du ministère de l'intérieur. L'article 6 ne donne pas de liste de missions : il charge le directeur général de diriger les activités des directions et services qu'il énumère. Les articles 18 à 23 fixent ensuite les missions des principales directions : ressources humaines, formation, protection, police aux frontières, sécurité publique, renseignement territorial, police judiciaire, compagnies républicaines de sécurité, inspection générale et coopération internationale. La direction de la coopération internationale de sécurité est dirigée conjointement avec le directeur général de la gendarmerie nationale. Le décret n° 2026-860 du 12 septembre 2026 lui confie la gestion administrative et financière de la coordination nationale pour la sécurité des grands événements.
 
 ## Détail
 
@@ -43,6 +44,7 @@ Les missions de la direction générale de la police nationale se lisent dans le
 | DGPN-M17 | Par la direction centrale des compagnies républicaines de sécurité, spécialisée dans le maintien et le rétablissement de l'ordre public sur l'ensemble du territoire : avoir autorité sur ces compagnies, être chargée de leur organisation et de leur contrôle, de la formation de leur personnel et de la mise en œuvre de leurs effectifs | Décret n° 2013-728 du 12 août 2013, art. 22-1 | source 9 |
 | DGPN-M18 | Par l'inspection générale de la police nationale : exercer une mission de contrôle sur les directions et services de la direction générale de la police nationale, de la préfecture de police et de la direction générale de la sécurité intérieure ; exercer des missions d'enquêtes administratives et judiciaires, d'inspection, d'évaluation et d'audit interne, d'analyse, de conseil et de maîtrise des risques | Décret n° 2013-728 du 12 août 2013, art. 22-2, al. 1 | source 10 |
 | DGPN-M19 | Par la direction de la coopération internationale de sécurité, dirigée conjointement avec la gendarmerie nationale : contribuer à l'élaboration et à la mise en œuvre de la stratégie internationale du ministère de l'intérieur, dont les orientations sont définies par la direction des affaires européennes et internationales | Décret n° 2013-728 du 12 août 2013, art. 23, al. 1 | source 11 |
+| DGPN-M20 | Assurer la gestion administrative et financière de la coordination nationale pour la sécurité des grands événements | Décret n° 2026-860 du 12 septembre 2026, art. 4, al. 1 | source 12 |
 
 ## Points à vérifier
 

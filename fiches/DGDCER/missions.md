@@ -5,11 +5,16 @@ annee_des_donnees: 2026
 sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052155249
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052155235
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052140462
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052140463
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052140465
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052140466
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052140467
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de la démocratie culturelle, des enseignements et de la recherche sont fixées par l'article 6 du décret n° 2009-1393 du 11 novembre 2009. La version citée est en vigueur depuis le 1er septembre 2025 et résulte du décret n° 2025-858 du 27 août 2025. La direction générale définit, coordonne et évalue la politique de l'Etat visant à garantir la participation et l'accès de tous les habitants aux enseignements et à la vie culturels. L'article détaille la démocratie culturelle et les territoires (I), l'enseignement supérieur, la recherche et la culture scientifique (II), puis l'animation des services et la tutelle (III).
+Les missions de la direction générale de la démocratie culturelle, des enseignements et de la recherche sont fixées par l'article 6 du décret n° 2009-1393 du 11 novembre 2009. La version citée est en vigueur depuis le 1er septembre 2025 et résulte du décret n° 2025-858 du 27 août 2025. La direction générale définit, coordonne et évalue la politique de l'Etat visant à garantir la participation et l'accès de tous les habitants aux enseignements et à la vie culturels. L'article détaille la démocratie culturelle et les territoires (I), l'enseignement supérieur, la recherche et la culture scientifique (II), puis l'animation des services et la tutelle (III). L'arrêté du 25 août 2025, qui organise la direction générale, ajoute des missions confiées à ses services, dont le classement des conservatoires et le secrétariat de conseils nationaux.
 
 ## Détail
 
@@ -34,12 +39,19 @@ Les missions de la direction générale de la démocratie culturelle, des enseig
 | DGDCER-M17 | Conduire la politique du ministère en matière de diffusion de la culture scientifique, technique et industrielle | Décret n° 2009-1393 du 11 novembre 2009, art. 6, II, al. 8 | source 1 |
 | DGDCER-M18 | Veiller à l'analyse des modèles économiques, notamment ceux des opérateurs | Décret n° 2009-1393 du 11 novembre 2009, art. 6, II, al. 9 | source 1 |
 | DGDCER-M19 | Assurer l'animation des services déconcentrés et des opérateurs dans son champ de compétence et exercer la tutelle des organismes relevant de son périmètre | Décret n° 2009-1393 du 11 novembre 2009, art. 6, III, al. 1 | source 1 |
+| DGDCER-M20 | Par le service de la démocratie culturelle et des territoires : animer l'action du ministère et contribuer aux politiques d'éducation aux médias et à l'information, de développement de l'esprit critique, d'innovation et de médiation numériques | Arrêté du 25 août 2025 (organisation de la direction générale de la démocratie culturelle, des enseignements et de la recherche), art. 2 | source 3 |
+| DGDCER-M21 | Par la délégation aux territoires : assurer l'organisation et le suivi des travaux du conseil national des territoires pour la culture et le suivi des conseils locaux ; fixer, en lien avec les directions générales, les orientations nationales des labels « Centres culturels de rencontre » et « Maisons des Illustres » | Arrêté du 25 août 2025 (organisation de la direction générale de la démocratie culturelle, des enseignements et de la recherche), art. 3 | source 4 |
+| DGDCER-M22 | Par la délégation aux territoires : élaborer et mettre en œuvre, en lien avec les services compétents, la stratégie du ministère pour les territoires ultra-marins et assurer une mission d'appui auprès des services déconcentrés ultra-marins | Arrêté du 25 août 2025 (organisation de la direction générale de la démocratie culturelle, des enseignements et de la recherche), art. 3 | source 4 |
+| DGDCER-M23 | Par la sous-direction des politiques transversales des enseignements, de la vie étudiante et de la recherche : assurer la tutelle de l'établissement public du Palais de la découverte et de la Cité des sciences et de l'industrie ; animer le Conseil national de l'enseignement supérieur et de la recherche artistiques et culturels et en assurer le secrétariat ; piloter les questions liées à la vie étudiante | Arrêté du 25 août 2025 (organisation de la direction générale de la démocratie culturelle, des enseignements et de la recherche), art. 5 | source 5 |
+| DGDCER-M24 | Par la sous-direction de l'enseignement supérieur et de la recherche en architecture et paysage : assurer le secrétariat et le suivi des travaux du Conseil national des enseignants-chercheurs des écoles nationales supérieures d'architecture, ainsi que des commissions compétentes en matière d'enseignement supérieur et de recherche en architecture et paysage | Arrêté du 25 août 2025 (organisation de la direction générale de la démocratie culturelle, des enseignements et de la recherche), art. 6 | source 6 |
+| DGDCER-M25 | Par la sous-direction des enseignements spécialisés, de l'enseignement supérieur et de la recherche de la création artistique : organiser l'évaluation et procéder au classement des conservatoires ; définir et organiser les cursus préparatoires à l'entrée dans l'enseignement supérieur de la création artistique | Arrêté du 25 août 2025 (organisation de la direction générale de la démocratie culturelle, des enseignements et de la recherche), art. 7 | source 7 |
 
 ## Points à vérifier
 
 - **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous.
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
 - **Recoupements** : la M6 et la M7 portent toutes deux sur l'aménagement culturel du territoire ; la M17 recoupe la M10.
-- **Non repris en ligne séparée** : la contribution à la gestion des ressources humaines et à la gestion budgétaire (III), et la répartition entre services et sous-directions, fixée par l'arrêté du 25 août 2025.
+- **Non repris en ligne séparée** : la contribution à la gestion des ressources humaines et à la gestion budgétaire (III). Le reste de l'arrêté du 25 août 2025 (articles 1er à 7) détaille le travail des services, de la délégation et des sous-directions, dont la tutelle des écoles, déjà couverte par la M19.
+- **M20 à M25** : l'arrêté est en vigueur dans l'archive, mais l'activité actuelle des instances et des dispositifs qu'il cite n'a pas été recherchée (actualité non vérifiée).
 - **Partenaires de la M12** : directions générales du ministère, Centre national du cinéma et de l'image animée, services déconcentrés et instance nationale indépendante chargée de l'évaluation de l'enseignement supérieur et de la recherche.
 - **Références** : dans chaque partie numérotée (I, II…), les alinéas sont comptés à partir de celui qui porte le numéro, tirets compris ; sans numéro de partie, ils sont comptés depuis le début de l'article.

@@ -5,11 +5,13 @@ annee_des_donnees: 2026
 sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054285400
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054285398
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054286710
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054286706
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de la recherche, de l'innovation et du numérique en santé sont fixées par l'article 2 du décret n° 2026-523 du 18 juin 2026, en vigueur depuis le 21 juin 2026. L'article 1er crée la direction au sein des ministères chargés de la santé, de l'action sociale et de la sécurité sociale. L'article 2 lui confie la politique du numérique, de la recherche et de l'innovation dans les secteurs sanitaire et médico-social, puis détaille neuf points. Le 6°, sur le numérique, est lui-même divisé en quatre parties, de a à d.
+Les missions de la direction générale de la recherche, de l'innovation et du numérique en santé sont fixées par l'article 2 du décret n° 2026-523 du 18 juin 2026, en vigueur depuis le 21 juin 2026. L'article 1er crée la direction au sein des ministères chargés de la santé, de l'action sociale et de la sécurité sociale. L'article 2 lui confie la politique du numérique, de la recherche et de l'innovation dans les secteurs sanitaire et médico-social, puis détaille neuf points. Le 6°, sur le numérique, est lui-même divisé en quatre parties, de a à d. Un arrêté du 18 juin 2026, qui organise la direction, y ajoute le fonctionnement des comités de protection des personnes et le guichet d'accompagnement des acteurs de l'innovation (M19 et M20).
 
 ## Détail
 
@@ -33,13 +35,15 @@ Les missions de la direction générale de la recherche, de l'innovation et du n
 | DGRINS-M16 | Assurer la tutelle d'établissements publics et organismes exerçant leurs activités dans les domaines du numérique, de la recherche appliquée et de l'innovation en santé | Décret n° 2026-523 du 18 juin 2026, art. 2, 8°, al. 1 | source 1 |
 | DGRINS-M17 | Animer la gouvernance, y compris au niveau territorial, des secteurs du numérique, de la recherche et de l'innovation en santé, en réunissant des instances associant notamment les représentants des usagers, des professionnels et des établissements ainsi que des acteurs économiques et industriels | Décret n° 2026-523 du 18 juin 2026, art. 2, 8°, al. 2 | source 1 |
 | DGRINS-M18 | Dans son domaine de compétence, en lien avec la délégation aux affaires européennes et internationales, contribuer à l'action ministérielle à l'échelle européenne et internationale et participer à la définition de la position française ainsi qu'à la représentation des ministres dans les instances européennes et internationales compétentes | Décret n° 2026-523 du 18 juin 2026, art. 2, 9° | source 1 |
+| DGRINS-M19 | Par la sous-direction de la recherche et du transfert de technologies : organiser et coordonner le fonctionnement des comités de protection des personnes | Arrêté du 18 juin 2026 (organisation de la direction générale de la recherche, de l'innovation et du numérique en santé), art. 4 | source 3 |
+| DGRINS-M20 | Par une mission d'appui rattachée au directeur général : assurer le pilotage du guichet fédéré d'accompagnement des acteurs de l'innovation en santé et l'animation territoriale | Arrêté du 18 juin 2026 (organisation de la direction générale de la recherche, de l'innovation et du numérique en santé), art. 2 | source 4 |
 
 ## Points à vérifier
 
-- **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous.
+- **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous. Cette recherche n'a pas porté sur l'arrêté du 18 juin 2026, lu dans la même archive.
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
 - **« Les ministères »** : dans le tableau, ces mots désignent les ministères chargés de la santé, de l'action sociale et de la sécurité sociale (article 2, alinéa 1).
 - **Cadre commun** : selon l'alinéa 2 de l'article 2, les missions des 1° à 9° s'exercent en liaison avec les autres directions et services concernés, leurs services déconcentrés et les établissements et organismes qui en relèvent.
 - **M4** : les appels à projets sont pilotés, le cas échéant, en partenariat avec les ministères chargés de la recherche et de l'industrie.
 - **M8** : les directions citées par le texte sont la direction générale de la cohésion sociale, la direction de la sécurité sociale et la direction générale de l'offre de soins.
-- **Organisation interne** : un arrêté du 18 juin 2026, en vigueur depuis le 1er novembre 2026, répartit ces missions entre quatre sous-directions et un pôle ; il n'est pas repris en lignes.
+- **Non repris en ligne séparée** : le reste de l'arrêté du 18 juin 2026 (articles 1er à 8), en vigueur depuis le 1er novembre 2026, qui répartit les missions du décret entre quatre sous-directions, un pôle et un cabinet.

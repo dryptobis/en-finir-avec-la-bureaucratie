@@ -6,11 +6,14 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051790752
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054303084
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054303068
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000006574193
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000021544718
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000020431957
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de l'administration et de la modernisation sont fixées par l'article 7 du décret n° 2012-1511 du 28 décembre 2012, dans sa version en vigueur depuis le 1er juillet 2025. La direction générale exerce une mission générale d'administration, d'organisation et de modernisation de l'administration centrale et des réseaux à l'étranger. L'article précise son rôle pour les ressources humaines, le budget, l'immobilier, la sécurité, les marchés publics et les passeports diplomatiques. L'article 12 de l'arrêté du 28 décembre 2012, dans sa version en vigueur depuis le 25 juin 2026, y ajoute deux missions. Selon l'article 1er du décret, elle est composée de quatre directions.
+Les missions de la direction générale de l'administration et de la modernisation sont fixées par l'article 7 du décret n° 2012-1511 du 28 décembre 2012, dans sa version en vigueur depuis le 1er juillet 2025. La direction générale exerce une mission générale d'administration, d'organisation et de modernisation de l'administration centrale et des réseaux à l'étranger. L'article précise son rôle pour les ressources humaines, le budget, l'immobilier, la sécurité, les marchés publics et les passeports diplomatiques. L'article 12 de l'arrêté du 28 décembre 2012, dans sa version en vigueur depuis le 25 juin 2026, y ajoute deux missions. Selon l'article 1er du décret, elle est composée de quatre directions. Le directeur général est aussi haut fonctionnaire correspondant de défense et de sécurité, avec les attributions fixées par le code de la défense.
 
 ## Détail
 
@@ -31,6 +34,9 @@ Les missions de la direction générale de l'administration et de la modernisati
 | DGAME-M13 | Assurer la liaison avec les conseillers diplomatiques auprès des préfets de région pour les matières relevant de ses compétences | Décret n° 2012-1511 du 28 décembre 2012, art. 7, al. 6 | source 1 |
 | DGAME-M14 | Appuyer la direction générale de la mondialisation dans la mise en œuvre des moyens budgétaires, financiers et en personnel propres à ses activités | Arrêté du 28 décembre 2012 (organisation de l'administration centrale), art. 12, al. 1 | source 2 |
 | DGAME-M15 | Mettre en œuvre la politique de formation des personnels du ministère des affaires étrangères, en s'appuyant sur l'académie diplomatique et consulaire, service à compétence nationale rattaché au directeur général | Arrêté du 28 décembre 2012 (organisation de l'administration centrale), art. 12, al. 1 | source 2 |
+| DGAME-M16 | Directeur général, haut fonctionnaire correspondant de défense et de sécurité : être le conseiller du ministre pour toutes les questions relatives à la défense et aux situations d'urgence affectant la défense, la sécurité et la vie de la nation ; avoir vocation à le représenter dans les commissions nationales et internationales traitant de ces questions | Code de la défense, art. R. 1143-4 | source 4 |
+| DGAME-M17 | Directeur général, haut fonctionnaire correspondant de défense et de sécurité : animer et coordonner, au sein du ministère, la politique en matière de défense, de vigilance, de prévention de crise et de situation d'urgence, et contrôler la préparation des mesures d'application | Code de la défense, art. R. 1143-5, al. 1 | source 5 |
+| DGAME-M18 | Directeur général, haut fonctionnaire correspondant de défense et de sécurité : être responsable, au sein du ministère, de l'application des dispositions relatives à la sécurité de défense et à la protection du secret ; en contrôler l'application dans les organismes rattachés | Code de la défense, art. R. 1143-6 | source 6 |
 
 ## Points à vérifier
 
@@ -40,3 +46,4 @@ Les missions de la direction générale de l'administration et de la modernisati
 - **M7 à M10** : l'article les rattache à la fonction de haut fonctionnaire correspondant de défense et de sécurité, exercée par le directeur général.
 - **Recoupement** : la formation des personnels relève de la stratégie de ressources humaines (M4) et fait l'objet d'une phrase propre dans l'arrêté (M15).
 - **Non repris en ligne séparée** : l'application du décret du 1er juin 1979, visé par le décret de 2012 (al. 4), et la suite de l'article 12 de l'arrêté, qui répartit le travail entre les directions et sous-directions.
+- **M16 à M18** : l'article 7 du décret renvoie, pour cette fonction, aux articles R. 1143-1 à R. 1143-8 du code de la défense, qui valent pour les hauts fonctionnaires de tous les ministères. Les neuf tâches de l'article R. 1143-5 ne sont pas reprises une à une ; le 8° (sécurité des systèmes d'information) recoupe la M9.

@@ -14,11 +14,12 @@ sources:
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044628757
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047449926
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042223785
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044404072
 ---
 
 ## Synthèse
 
-Les missions de la Caisse nationale de l'assurance maladie sont fixées principalement par l'article L. 221-1 du code de la sécurité sociale, dans sa version en vigueur depuis le 22 décembre 2023. Selon cet article, elle gère deux branches du régime général : maladie, maternité, invalidité et décès, d'une part, accidents du travail et maladies professionnelles, d'autre part. L'article énumère son rôle, qui va de l'équilibre financier au contrôle médical, à la prévention et à l'action sanitaire et sociale. Le code de la santé publique lui confie aussi le dossier médical partagé et la dématérialisation des prescriptions.
+Les missions de la Caisse nationale de l'assurance maladie sont fixées principalement par l'article L. 221-1 du code de la sécurité sociale, dans sa version en vigueur depuis le 22 décembre 2023. Selon cet article, elle gère deux branches du régime général : maladie, maternité, invalidité et décès, d'une part, accidents du travail et maladies professionnelles, d'autre part. L'article énumère son rôle, qui va de l'équilibre financier au contrôle médical, à la prévention et à l'action sanitaire et sociale. Le code de la santé publique lui confie aussi le dossier médical partagé et la dématérialisation des prescriptions. L'article L. 224-14 du code de la sécurité sociale lui confie, comme aux autres caisses nationales qu'il mentionne, des actions de contrôle contre les fraudes.
 
 ## Détail
 
@@ -47,13 +48,14 @@ Les missions de la Caisse nationale de l'assurance maladie sont fixées principa
 | CNAM-M21 | Assurer la gestion administrative de l'Union nationale des caisses d'assurance maladie, sous l'autorité du directeur général | Code de la sécurité sociale, art. L. 182-2-5 | source 8 |
 | CNAM-M22 | Accueillir en son sein le fonds de lutte contre les addictions | Code de la sécurité sociale, art. L. 221-1-4, I | source 9 |
 | CNAM-M23 | Accueillir en son sein le fonds d'investissement dans la prévention de l'usure professionnelle, qui participe au financement par les employeurs d'actions de sensibilisation et de prévention, de formation, de reconversion et de prévention de la désinsertion professionnelle | Code de la sécurité sociale, art. L. 221-1-5, I et II | source 10 |
+| CNAM-M24 | Mettre en œuvre ou coordonner, comme les autres caisses nationales mentionnées à cet article, des actions de contrôle sur le service des prestations afin de détecter les fraudes et les comportements abusifs | Code de la sécurité sociale, art. L. 224-14 | source 12 |
 
 ## Points à vérifier
 
 - **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous.
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
-- **Statut des lignes** : les M1 à M13 viennent de la liste « a pour rôle » de l'article L. 221-1 (1° à 12°, avec un 1° bis et un 4° bis ; le 11° est abrogé). La M14 vient du même article. Les M15 à M23 viennent d'autres articles.
+- **Statut des lignes** : les M1 à M13 viennent de la liste « a pour rôle » de l'article L. 221-1 (1° à 12°, avec un 1° bis et un 4° bis ; le 11° est abrogé). La M14 vient du même article. Les M15 à M24 viennent d'autres articles.
 - **M1** : l'article renvoie aux 1° et 2° de l'article L. 200-2 (source 11), qui donne le nom des branches.
 - **M20** : les mots entre parenthèses résument l'objet du chapitre et ne figurent pas à l'article L. 169-11.
 - **M22 et M23** : les articles créent ces fonds « au sein » de la caisse ; ils n'emploient pas le mot « mission » pour la caisse elle-même.
-- **Non repris en ligne séparée** : le rapport annuel d'activité et de gestion (art. L. 221-1), l'enregistrement des ressources de l'assurance maladie (art. L. 241-2), les pénalités et contributions dont le produit lui est affecté, et des attributions ponctuelles prévues par d'autres articles.
+- **Non repris en ligne séparée** : le rapport annuel d'activité et de gestion (art. L. 221-1), l'enregistrement des ressources de l'assurance maladie (art. L. 241-2), les pénalités et contributions dont le produit lui est affecté, les pouvoirs communs aux organismes nationaux, soit le droit d'inspection (art. L. 224-4), les prescriptions aux organismes de base (art. L. 224-11), les marchés (art. L. 224-12) et le financement et l'approbation des budgets locaux (art. L. 224-13), et des attributions ponctuelles prévues par d'autres articles.

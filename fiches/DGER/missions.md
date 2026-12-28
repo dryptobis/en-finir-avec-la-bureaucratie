@@ -10,11 +10,14 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000047742315
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000039767488
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000039767486
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045629095
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044365167
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000042750321
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de l'enseignement et de la recherche sont fixées par l'article 5 du décret n° 2008-636 du 30 juin 2008, dans sa version en vigueur depuis le 1er janvier 2020. La direction générale exerce les compétences du ministère chargé de l'agriculture relatives à la formation initiale et continue, à la recherche, à la politique d'innovation et au développement. L'article détaille l'enseignement et la formation (I), la recherche, l'innovation et le développement agricole et rural (II), puis les contrôles et la tutelle (III). L'article 1er du même décret classe cette direction générale dans l'administration centrale du ministère. L'arrêté du 30 juin 2008, qui organise la direction générale, ajoute des missions confiées à ses services et sous-directions, dont les référentiels des diplômes et les contrats avec les établissements privés.
+Les missions de la direction générale de l'enseignement et de la recherche sont fixées par l'article 5 du décret n° 2008-636 du 30 juin 2008, dans sa version en vigueur depuis le 1er janvier 2020. La direction générale exerce les compétences du ministère chargé de l'agriculture relatives à la formation initiale et continue, à la recherche, à la politique d'innovation et au développement. L'article détaille l'enseignement et la formation (I), la recherche, l'innovation et le développement agricole et rural (II), puis les contrôles et la tutelle (III). L'article 1er du même décret classe cette direction générale dans l'administration centrale du ministère. L'arrêté du 30 juin 2008, qui organise la direction générale, ajoute des missions confiées à ses services et sous-directions, dont les référentiels des diplômes et les contrats avec les établissements privés. Le code rural et de la pêche maritime confie au directeur général la présidence de deux instances.
 
 ## Détail
 
@@ -39,6 +42,8 @@ Les missions de la direction générale de l'enseignement et de la recherche son
 | DGER-M17 | Par la sous-direction des établissements, des dotations et des compétences : impulser la politique de contractualisation entre l'Etat et les établissements privés d'enseignement technique et suivre les établissements sous contrat ; définir et piloter la politique de gestion de crise et de sécurité des établissements d'enseignement technique agricole | Arrêté du 30 juin 2008 (organisation de la direction générale de l'enseignement et de la recherche), art. 5 | source 5 |
 | DGER-M18 | Par la sous-direction de l'enseignement supérieur : exercer les prérogatives du ministère à l'égard des établissements privés d'enseignement supérieur et mettre en œuvre la contractualisation avec eux ; assurer le pilotage et le suivi du dispositif national d'appui à l'enseignement agricole | Arrêté du 30 juin 2008 (organisation de la direction générale de l'enseignement et de la recherche), art. 7 | source 6 |
 | DGER-M19 | Par la sous-direction de la recherche, de l'innovation et des coopérations internationales : veiller à la cohérence de la programmation et de la mise en œuvre du compte d'affectation spéciale « Développement agricole et rural » ; être responsable de la contractualisation avec les établissements de recherche et les instituts techniques | Arrêté du 30 juin 2008 (organisation de la direction générale de l'enseignement et de la recherche), art. 8 | source 7 |
+| DGER-M20 | Directeur général : présider la commission « développement agricole et rural », dont la direction générale assure le secrétariat (art. D. 611-16) | Code rural et de la pêche maritime, art. D. 611-15, I | source 8 |
+| DGER-M21 | Directeur général : réunir et présider le conseil des directeurs des écoles nationales vétérinaires | Code rural et de la pêche maritime, art. R. 812-62, al. 1 | source 9 |
 
 ## Points à vérifier
 
@@ -48,3 +53,4 @@ Les missions de la direction générale de l'enseignement et de la recherche son
 - **Non repris en ligne séparée** : les liaisons avec les ministères chargés de l'éducation nationale, de l'enseignement supérieur, de la recherche et les autres ministères concernés (I, al. 3), prévues « à cet effet ». Le reste de l'arrêté du 30 juin 2008 (articles 1er à 9) détaille le travail des services et des sous-directions, dont les tutelles, déjà couvertes par la M12, et la gestion des programmes budgétaires.
 - **M14 à M19** : l'arrêté est en vigueur dans l'archive, mais l'activité actuelle des instances et des dispositifs qu'il cite n'a pas été recherchée (actualité non vérifiée).
 - **Références** : dans chaque partie numérotée (I, II…), les alinéas sont comptés à partir de celui qui porte le numéro, tirets compris ; sans numéro de partie, ils sont comptés depuis le début de l'article.
+- **Institut dissous (M12)** : l'article 5 du décret cite encore l'Institut agronomique, vétérinaire et forestier de France. Cet établissement a été dissous au 1er janvier 2021 et ses biens, droits et obligations ont été transférés à l'Institut national de recherche pour l'agriculture, l'alimentation et l'environnement (loi n° 2020-1674 du 24 décembre 2020, art. 46, I, source 10). Cette partie de la mission est donc sans objet depuis cette date.

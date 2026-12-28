@@ -13,11 +13,14 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052133995
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049383087
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049383071
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054924472
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000029110072
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032828923
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de la santé sont fixées par l'article D. 1421-1 du code de la santé publique, dans sa version en vigueur depuis le 21 juin 2026. La direction prépare la politique de santé publique et contribue à sa mise en œuvre. L'article détaille dix points, qui vont des objectifs et des plans de santé publique aux droits des malades, à la qualité des soins, au risque infectieux, aux crises sanitaires et à la tutelle d'établissements. En cas de crise grave, son directeur général peut être autorisé par le ministre à diriger l'action d'autres directions et services. L'article D. 1421-2 fixe séparément les missions de la direction générale de l'offre de soins. D'autres articles du même code lui confient le secrétariat de trois instances. L'arrêté du 6 avril 2016, qui organise la direction, ajoute des missions confiées à son directeur général, au centre de crises sanitaires et à trois sous-directions.
+Les missions de la direction générale de la santé sont fixées par l'article D. 1421-1 du code de la santé publique, dans sa version en vigueur depuis le 21 juin 2026. La direction prépare la politique de santé publique et contribue à sa mise en œuvre. L'article détaille dix points, qui vont des objectifs et des plans de santé publique aux droits des malades, à la qualité des soins, au risque infectieux, aux crises sanitaires et à la tutelle d'établissements. En cas de crise grave, son directeur général peut être autorisé par le ministre à diriger l'action d'autres directions et services. L'article D. 1421-2 fixe séparément les missions de la direction générale de l'offre de soins. D'autres articles du même code lui confient le secrétariat de trois instances. L'arrêté du 6 avril 2016, qui organise la direction, ajoute des missions confiées à son directeur général, au centre de crises sanitaires et à trois sous-directions. Depuis le 1er octobre 2026, son directeur général ou l'adjoint de celui-ci est aussi délégué interministériel à la santé mentale et à la psychiatrie.
 
 ## Détail
 
@@ -55,6 +58,9 @@ Les missions de la direction générale de la santé sont fixées par l'article 
 | DGS-M30 | Par la sous-direction de la prévention des risques liés à l'environnement et à l'alimentation : établir les modalités d'approbation des produits et procédés de traitement des eaux et d'autorisation de mise sur le marché des matériaux en contact avec l'eau | Arrêté du 6 avril 2016 (organisation de la direction générale de la santé), art. 6, 6° | source 9 |
 | DGS-M31 | Par la sous-direction de l'appui au pilotage et des ressources : organiser la participation de la direction à l'élaboration des projets de loi de financement de la sécurité sociale ainsi qu'à l'élaboration et au suivi des dispositifs contractuels établis avec les organismes de l'assurance maladie ; organiser les relations avec ces organismes | Arrêté du 6 avril 2016 (organisation de la direction générale de la santé), art. 7, 3° | source 10 |
 | DGS-M32 | Par la sous-direction de l'appui au pilotage et des ressources : assurer le secrétariat général de la Conférence nationale de santé, de la Commission d'accès des personnes nées d'une assistance médicale à la procréation aux données des tiers donneurs et du comité de veille et d'anticipation des risques sanitaires | Arrêté du 6 avril 2016 (organisation de la direction générale de la santé), art. 7, 6° | source 10 |
+| DGS-M33 | Par son directeur général ou son directeur général adjoint : exercer les fonctions de délégué interministériel à la santé mentale et à la psychiatrie | Décret n° 2026-905 du 28 septembre 2026, art. 3 | source 11 |
+| DGS-M34 | Par son directeur général : présider le comité permanent restreint qui prépare les travaux et délibérations du comité interministériel pour la santé et coordonne leur mise en œuvre | Code de la santé publique, art. D. 1411-32 | source 12 |
+| DGS-M35 | Assurer le secrétariat de la commission qui examine les demandes d'agrément des associations d'usagers du système de santé et instruire ces demandes | Code de la santé publique, art. R. 1114-7 | source 13 |
 
 ## Points à vérifier
 
@@ -67,3 +73,4 @@ Les missions de la direction générale de la santé sont fixées par l'article 
 - **Non repris en ligne séparée** : la direction par un directeur général assisté d'un adjoint (article D. 1421-1, dernier alinéa). Le reste de l'arrêté du 6 avril 2016 (articles 1er à 7) détaille le travail du centre de crises sanitaires et des sous-directions, dont la tutelle de chaque agence sanitaire, déjà couverte par la M18.
 - **Arrêté du 6 avril 2016 (M23 à M32)** : son article 7, 6°, cite aussi le secrétariat général du Haut Conseil de la santé publique, déjà en M20, et celui du Comité médical supérieur, non repris car cette appellation est à vérifier. Son article 6, 9°, cite encore l'Institut de radioprotection et de sûreté nucléaire ; l'actualité de cette mention n'a pas été vérifiée.
 - **M20 à M22** : les articles sont en vigueur dans l'archive ; la fiche ne dit pas si le Comité national pour l'évaluation médicale se réunit encore.
+- **M33 à M35** : les missions de la délégation interministérielle (décret n° 2026-905, art. 2) font l'objet d'une fiche distincte (DISMP). Le secrétariat de la commission de l'article R. 6213-20 du code de la santé publique, partagé avec le Centre national de gestion, n'est pas repris.

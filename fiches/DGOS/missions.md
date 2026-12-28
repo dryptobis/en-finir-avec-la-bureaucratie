@@ -5,11 +5,14 @@ annee_des_donnees: 2026
 sources:
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054291509
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000054291222
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049332466
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049332468
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000049332472
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de l'offre de soins sont fixées par l'article D. 1421-2 du code de la santé publique, dans sa version en vigueur depuis le 21 juin 2026. La direction générale participe à la politique de santé et est chargée de l'élaboration, du pilotage et de l'évaluation de la politique de l'offre de soins. L'article énumère ensuite, « à ce titre », les missions numérotées de 1° à 19°, le 13° étant abrogé. Elles s'exercent en liaison avec les autres directions et ministères concernés, les agences régionales de santé, les caisses nationales d'assurance maladie et les organismes intervenant dans le domaine de l'offre de soins.
+Les missions de la direction générale de l'offre de soins sont fixées par l'article D. 1421-2 du code de la santé publique, dans sa version en vigueur depuis le 21 juin 2026. La direction générale participe à la politique de santé et est chargée de l'élaboration, du pilotage et de l'évaluation de la politique de l'offre de soins. L'article énumère ensuite, « à ce titre », les missions numérotées de 1° à 19°, le 13° étant abrogé. Elles s'exercent en liaison avec les autres directions et ministères concernés, les agences régionales de santé, les caisses nationales d'assurance maladie et les organismes intervenant dans le domaine de l'offre de soins. L'arrêté du 26 mars 2024, qui organise la direction générale, précise d'autres attributions, dont les règles des urgences et des transports sanitaires, la médecine légale, la certification périodique et le secrétariat de plusieurs instances nationales (M21 à M25).
 
 ## Détail
 
@@ -35,11 +38,16 @@ Les missions de la direction générale de l'offre de soins sont fixées par l'a
 | DGOS-M18 | Elaborer les règles relatives à la gouvernance, à l'organisation générale et à la gestion des établissements publics de santé | Code de la santé publique, art. D. 1421-2, 17° | source 1 |
 | DGOS-M19 | Etre responsable du développement et de la régulation des pratiques de soins liées aux innovations numériques, en lien avec la délégation au numérique en santé | Code de la santé publique, art. D. 1421-2, 18° | source 1 |
 | DGOS-M20 | Assurer le pilotage de la transition écologique du système de santé | Code de la santé publique, art. D. 1421-2, 19° | source 1 |
+| DGOS-M21 | Par la sous-direction de l'accès aux soins et du premier recours : définir les règles relatives aux structures de médecine d'urgence, aux services d'accès aux soins et aux transports sanitaires, en lien avec la direction générale chargée de la sécurité civile | Arrêté du 26 mars 2024 (organisation de la direction générale de l'offre de soins), art. 2 | source 3 |
+| DGOS-M22 | Par la sous-direction de la prise en charge hospitalière et des parcours ville-hôpital : définir la réglementation relative à la médecine légale | Arrêté du 26 mars 2024 (organisation de la direction générale de l'offre de soins), art. 3 | source 4 |
+| DGOS-M23 | Par la sous-direction de la prise en charge hospitalière et des parcours ville-hôpital : assurer le secrétariat du Comité national de l'organisation sanitaire et sociale | Arrêté du 26 mars 2024 (organisation de la direction générale de l'offre de soins), art. 3 | source 4 |
+| DGOS-M24 | Par la sous-direction des ressources humaines du système de santé : assurer le pilotage du dispositif de certification périodique des professions de santé à ordre ; veiller au bon fonctionnement des instances ordinales | Arrêté du 26 mars 2024 (organisation de la direction générale de l'offre de soins), art. 5 | source 5 |
+| DGOS-M25 | Par la sous-direction des ressources humaines du système de santé : assurer le secrétariat du Haut Conseil des professions paramédicales, de la Commission nationale d'équivalence des titres et diplômes, de la Commission nationale des études de maïeutique, médecine, odontologie et pharmacie et de l'instance nationale de médiation | Arrêté du 26 mars 2024 (organisation de la direction générale de l'offre de soins), art. 5 | source 5 |
 
 ## Points à vérifier
 
-- **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous.
+- **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous. Cette recherche n'a pas porté sur l'arrêté du 26 mars 2024, lu dans la même archive.
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
-- **Recoupements** : les M1 et M2 sont les formules générales de l'article ; les M3 à M20 les détaillent.
+- **Recoupements** : les M1 et M2 sont les formules générales de l'article ; les M3 à M20 les détaillent ; les M21 à M25 viennent de l'arrêté d'organisation.
 - **Texte de création** : le décret n° 2010-271 du 15 mars 2010, cité par la fiche d'identité, a introduit ces missions dans le code de la santé publique ; elles se lisent aujourd'hui dans le code.
-- **Non repris en ligne séparée** : des précisions des 2°, 7°, 8° et 15° (exemples introduits par « notamment », représentation des personnels, prévention des risques professionnels), la mention « à titre libéral ou salarié » du 9° et la répartition entre sous-directions, fixée par l'arrêté du 26 mars 2024 (source 2).
+- **Non repris en ligne séparée** : des précisions des 2°, 7°, 8° et 15° (exemples introduits par « notamment », représentation des personnels, prévention des risques professionnels), la mention « à titre libéral ou salarié » du 9° et le reste de l'arrêté du 26 mars 2024 (articles 1er à 6, article 1er en source 2), qui détaille le travail des sous-directions et nomme les organismes sous tutelle (articles 5 et 6).

@@ -11,11 +11,12 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000023782442
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045389615
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000045480490
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000019241106
 ---
 
 ## Synthèse
 
-Les missions du Défenseur des droits sont fixées par la loi organique n° 2011-333 du 29 mars 2011. L'article 4 le charge de cinq missions : droits des usagers des services publics, droits de l'enfant, lutte contre les discriminations et promotion de l'égalité, déontologie des personnes exerçant des activités de sécurité, protection des lanceurs d'alerte. D'autres articles précisent ce qu'il fait dans ces domaines, notamment les recommandations (article 25), la médiation (article 26) et l'aide aux victimes de discrimination (article 27). L'article 35-1, en vigueur depuis le 23 mars 2022, fixe son rôle dans le traitement des signalements des lanceurs d'alerte. L'article L. 133-3 du code pénitentiaire le charge aussi de veiller à la déontologie du service public pénitentiaire.
+Les missions du Défenseur des droits sont fixées par l'article 71-1 de la Constitution et par la loi organique n° 2011-333 du 29 mars 2011. La Constitution lui confie de veiller au respect des droits et libertés par les administrations et les organismes chargés d'un service public. L'article 4 de la loi organique le charge de cinq missions : droits des usagers des services publics, droits de l'enfant, lutte contre les discriminations et promotion de l'égalité, déontologie des personnes exerçant des activités de sécurité, protection des lanceurs d'alerte. D'autres articles précisent ce qu'il fait dans ces domaines, notamment les recommandations (article 25), la médiation (article 26) et l'aide aux victimes de discrimination (article 27). L'article 35-1, en vigueur depuis le 23 mars 2022, fixe son rôle dans le traitement des signalements des lanceurs d'alerte. L'article L. 133-3 du code pénitentiaire le charge aussi de veiller à la déontologie du service public pénitentiaire.
 
 ## Détail
 
@@ -37,6 +38,7 @@ Les missions du Défenseur des droits sont fixées par la loi organique n° 2011
 | DDD-M14 | Orienter l'auteur d'un signalement qui relève de la compétence d'une autre autorité vers celle-ci ; lorsque le signalement ne relève d'aucune des autorités prévues par la loi ou concerne plusieurs d'entre elles, l'orienter vers l'autorité, l'administration ou l'organisme le mieux à même d'en connaître | Loi organique n° 2011-333 du 29 mars 2011, art. 35-1, III | source 7 |
 | DDD-M15 | Rendre un avis, lorsqu'il est saisi par une personne, sur sa qualité de lanceur d'alerte au regard des conditions fixées par la loi, ou sur le respect des conditions pour bénéficier de la protection prévue par un autre dispositif spécifique de signalement | Loi organique n° 2011-333 du 29 mars 2011, art. 35-1, IV | source 7 |
 | DDD-M16 | Veiller, dans les conditions prévues par la loi organique, au respect de la déontologie du service public pénitentiaire ; pouvoir procéder à des vérifications dans des locaux de l'administration pénitentiaire | Code pénitentiaire, art. L. 133-3 | source 8 |
+| DDD-M17 | Veiller au respect des droits et libertés par les administrations de l'Etat, les collectivités territoriales, les établissements publics, ainsi que par tout organisme investi d'une mission de service public, ou à l'égard duquel la loi organique lui attribue des compétences | Constitution du 4 octobre 1958, art. 71-1, al. 1 | source 9 |
 
 ## Points à vérifier
 
@@ -44,6 +46,6 @@ Les missions du Défenseur des droits sont fixées par la loi organique n° 2011
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
 - **Statut des lignes** : les M1 à M5 viennent de l'article 4 (« est chargé »). Les M6 à M15 sont des attributions fixées par d'autres articles de la même loi organique ; les M13 à M15 précisent la M5.
 - **Article 4, 5°** : le texte consolidé mentionne à cet endroit des dispositions déclarées non conformes à la Constitution par la décision n° 2016-740 DC du 8 décembre 2016 ; elles ne figurent plus dans le texte.
-- **Constitution** : l'article 71-1 de la Constitution, qui institue le Défenseur des droits, n'a pas été trouvé dans l'archive consultée ; il n'est donc pas cité comme source.
-- **Non repris en ligne séparée** : les moyens d'enquête (art. 18 à 22), la transaction (art. 28), la saisine des autorités disciplinaires ou de sanction (art. 29 et 30), les avis demandés par le Premier ministre ou les présidents des assemblées (art. 32, al. 2 et 3), les observations devant les juridictions (art. 33), la saisine des autorités locales pour l'aide sociale à l'enfance (art. 35) et les rapports, dont le rapport consacré aux droits de l'enfant et celui, tous les deux ans, sur la protection des lanceurs d'alerte (art. 36).
+- **Non repris en ligne séparée** : l'association, à sa demande, aux travaux de la Commission nationale de l'informatique et des libertés et de la Commission d'accès aux documents administratifs (art. 9), les moyens d'enquête (art. 18 à 22), la transaction (art. 28), la saisine des autorités disciplinaires ou de sanction (art. 29 et 30), les avis demandés par le Premier ministre ou les présidents des assemblées (art. 32, al. 2 et 3), les observations devant les juridictions (art. 33), la saisine des autorités locales pour l'aide sociale à l'enfance (art. 35) et les rapports, dont le rapport consacré aux droits de l'enfant et celui, tous les deux ans, sur la protection des lanceurs d'alerte (art. 36).
 - **M16** : cette ligne vient du code pénitentiaire ; elle précise la M4.
+- **M17** : cette ligne reprend la mission générale fixée par la Constitution ; les M1 à M5 la détaillent.

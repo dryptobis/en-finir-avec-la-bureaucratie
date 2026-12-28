@@ -10,7 +10,7 @@ sources:
 
 ## Synthèse
 
-Les missions de la direction de l'animation de la recherche, des études et des statistiques sont fixées par l'article 1er du décret n° 93-57 du 15 janvier 1993, dans sa version en vigueur depuis le 20 juillet 2023. La direction fournit au ministre chargé du travail, de l'emploi et de la formation professionnelle des informations statistiques et des études. Elle est responsable de la production statistique dans ces domaines, « dans le respect de l'indépendance professionnelle ». Elle assure aussi des études et des analyses économiques, promeut l'évaluation et anime la recherche. L'arrêté du 26 novembre 2015 l'organise en quatre sous-directions (article 2).
+Les missions de la direction de l'animation de la recherche, des études et des statistiques sont fixées par l'article 1er du décret n° 93-57 du 15 janvier 1993, dans sa version en vigueur depuis le 20 juillet 2023. La direction fournit au ministre chargé du travail, de l'emploi et de la formation professionnelle des informations statistiques et des études. Elle est responsable de la production statistique dans ces domaines, « dans le respect de l'indépendance professionnelle ». Elle assure aussi des études et des analyses économiques, promeut l'évaluation et anime la recherche. L'arrêté du 26 novembre 2015 l'organise en quatre sous-directions (article 2) et confie à l'une d'elles la tutelle du Centre d'études et de recherches sur les qualifications (article 6).
 
 ## Détail
 
@@ -24,6 +24,7 @@ Les missions de la direction de l'animation de la recherche, des études et des 
 | DARES-M6 | Promouvoir les travaux d'évaluation des actions menées dans les domaines du travail, de l'emploi et de la formation professionnelle ; contribuer à l'élaboration, à la validation et à la mise en œuvre des méthodes d'évaluation | Décret n° 93-57 du 15 janvier 1993, art. 1er, al. 7 | source 1 |
 | DARES-M7 | Etre chargée de la conception de l'appareil statistique, de la collecte, de l'exploitation et de la diffusion des statistiques publiques dans les domaines du travail, de l'emploi et de la formation professionnelle | Décret n° 93-57 du 15 janvier 1993, art. 1er, al. 8 | source 1 |
 | DARES-M8 | Animer les travaux de recherche dans ces mêmes domaines, valoriser les résultats de la recherche et être l'interlocuteur du ministère de la recherche pour l'instruction des crédits relevant du budget civil de la recherche et du développement | Décret n° 93-57 du 15 janvier 1993, art. 1er, al. 9 | source 1 |
+| DARES-M9 | Etre en charge, par l'une de ses sous-directions, de la tutelle du Centre d'études et de recherches sur les qualifications | Arrêté du 26 novembre 2015, art. 6 | source 3 |
 
 ## Points à vérifier
 
@@ -31,4 +32,4 @@ Les missions de la direction de l'animation de la recherche, des études et des 
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
 - **Recoupements** : les M2 et M7 portent toutes deux sur la production des statistiques, et les M1 et M3 sur les études ; l'article les énonce séparément.
 - **Rédaction de l'article** : la M4 garde les termes du décret (« les services, autres services du ministère »). Dans la M7, une virgule manquante a été rétablie entre « la collecte » et « l'exploitation ».
-- **Non repris en ligne séparée** : la répartition des thèmes entre les sous-directions, et l'animation par l'une d'elles du réseau des services d'études, de statistiques et d'évaluation des directions régionales (arrêté du 26 novembre 2015, article 6, source 3).
+- **Non repris en ligne séparée** : la répartition des thèmes entre les sous-directions, la contribution des sous-directions thématiques, par leur expertise, à l'élaboration des politiques publiques (arrêté du 26 novembre 2015, articles 3 à 5), et l'animation par l'une d'elles du réseau des services d'études, de statistiques et d'évaluation des directions régionales (arrêté du 26 novembre 2015, article 6, source 3).

@@ -37,5 +37,5 @@ Les missions de la direction de l'information légale et administrative sont fix
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
 - **Statut des lignes** : les M1 à M3 sont les missions générales du premier alinéa ; les M4 à M12 sont les tâches énumérées « à ce titre ».
 - **Recoupements** : les M5 à M8 précisent la M4 (« plus particulièrement ») ; la M11 est un moyen d'action rattaché à la M10, présenté comme une faculté.
-- **Non repris en ligne séparée** : la répartition des tâches entre les sous-directions et le secrétariat général (arrêté du 2 janvier 2017, dont l'article 3 est en source 3). Les autres textes qui citent la direction pour une publication particulière n'ont pas été recensés.
+- **Non repris en ligne séparée** : la répartition des tâches entre les sous-directions et le secrétariat général : les articles 3 à 5 de l'arrêté du 2 janvier 2017 (article 3 en source 3) détaillent des missions déjà présentes dans le tableau, comme la diffusion du droit, l'édition et l'information des usagers, ou la gestion interne. Les autres textes qui citent la direction pour une publication particulière n'ont pas été recensés.
 - **M13** : l'article renvoie à l'article 21 et au paragraphe 3 de l'article 23 bis de la directive ; la parenthèse résume le titre de celle-ci.

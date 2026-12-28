@@ -8,11 +8,16 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000028888213
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000030939233
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000034944235
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052568032
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006213566
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000036891335
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000028912053
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037289946
 ---
 
 ## Synthèse
 
-Les missions de la direction générale de la sécurité intérieure sont fixées par les articles 1er, 2 et 5 du décret n° 2014-445 du 30 avril 2014. L'article 1er la définit comme un service actif de la police nationale, chargé du renseignement intéressant la sécurité nationale ou les intérêts fondamentaux de la Nation, et qui concourt à la police judiciaire. L'article 2, dans sa version en vigueur depuis le 9 avril 2022, énumère sept domaines, de a à g, dont la lutte contre le terrorisme, où elle est chef de file. L'article R. 811-1 du code de la sécurité intérieure la classe parmi les services spécialisés de renseignement, dont les missions communes sont fixées par l'article L. 811-2 du même code.
+Les missions de la direction générale de la sécurité intérieure sont fixées par les articles 1er, 2 et 5 du décret n° 2014-445 du 30 avril 2014. L'article 1er la définit comme un service actif de la police nationale, chargé du renseignement intéressant la sécurité nationale ou les intérêts fondamentaux de la Nation, et qui concourt à la police judiciaire. L'article 2, dans sa version en vigueur depuis le 9 avril 2022, énumère sept domaines, de a à g, dont la lutte contre le terrorisme, où elle est chef de file. L'article R. 811-1 du code de la sécurité intérieure la classe parmi les services spécialisés de renseignement, dont les missions communes sont fixées par l'article L. 811-2 du même code. Deux services rattachés à la direction ont en outre des missions propres au profit de la justice : la captation judiciaire de données et le déchiffrement.
 
 ## Détail
 
@@ -31,6 +36,8 @@ Les missions de la direction générale de la sécurité intérieure sont fixée
 | DGSI-M11 | Pour les seuls besoins des missions a à g de l'article 2, contribuer à la surveillance des communications électroniques et radioélectriques | Décret n° 2014-445 du 30 avril 2014, art. 2, dernier al. | source 2 |
 | DGSI-M12 | Assurer les liaisons nécessaires, dans ses domaines de compétence, avec les services ou organismes concernés, français ou étrangers | Décret n° 2014-445 du 30 avril 2014, art. 5, al. 1 | source 3 |
 | DGSI-M13 | Comme service spécialisé de renseignement : rechercher, collecter, exploiter et mettre à disposition du Gouvernement, en France et à l'étranger, les renseignements relatifs aux enjeux géopolitiques et stratégiques ainsi qu'aux menaces et aux risques susceptibles d'affecter la vie de la Nation ; contribuer à la connaissance et à l'anticipation de ces enjeux ainsi qu'à la prévention et à l'entrave de ces risques et de ces menaces | Code de la sécurité intérieure, art. L. 811-2, al. 1 | source 4 |
+| DGSI-M14 | Par le service technique national de captation judiciaire, service à compétence nationale rattaché au directeur technique de la direction générale : concevoir, centraliser et mettre en œuvre les dispositifs techniques mentionnés à l'article 706-102-1 du code de procédure pénale et ceux d'activation à distance d'un appareil électronique ; coordonner ou réaliser leur installation ; animer le réseau des services du ministère compétents | Arrêté du 9 mai 2018, art. 2 | source 6 |
+| DGSI-M15 | Par le centre technique d'assistance, placé sous l'autorité du directeur général : être l'organisme technique visé à l'article 230-2 du code de procédure pénale, chargé sur réquisition judiciaire de la mise au clair de données chiffrées | Décret n° 2002-1073 du 7 août 2002, art. 2 | source 7 |
 
 ## Points à vérifier
 
@@ -40,3 +47,4 @@ Les missions de la direction générale de la sécurité intérieure sont fixée
 - **Découpage** : le b de l'article 2 est réparti en deux lignes, M4 (concours à la prévention et à la répression) et M5 (rôle de chef de file).
 - **Article L. 811-2** : la version citée est en vigueur jusqu'au 31 décembre 2028. Une nouvelle version, déjà publiée, s'applique au 1er janvier 2029 ; elle ne change pas l'alinéa cité.
 - **Non repris** : l'obligation faite aux autres services de lui transmettre leurs renseignements (article 3), l'organisation territoriale (article 4) et la liste de ses directions internes (article 6-1 du décret n° 2013-728 du 12 août 2013).
+- **M14 à M15** : le rattachement de ces services est fixé par l'article 1er de l'arrêté du 9 mai 2018 et par l'article 1er du décret n° 2002-1073.

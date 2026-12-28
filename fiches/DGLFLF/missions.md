@@ -7,11 +7,14 @@ sources:
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000026809251
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006532643
   - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000006532646
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000030403867
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000045748102
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000030403874
 ---
 
 ## Synthèse
 
-Les missions de la délégation générale à la langue française et aux langues de France sont fixées par l'article 7 du décret n° 2009-1393 du 11 novembre 2009, qui organise l'administration centrale du ministère de la culture, dans sa version en vigueur depuis le 2 janvier 2021. La délégation oriente et coordonne les politiques publiques relatives à l'emploi, à l'usage et à l'enrichissement de la langue française. Elle veille aussi à la place des langues de France dans les politiques culturelles. L'article 1er de l'arrêté du 17 novembre 2009 ajoute la maîtrise de la langue et l'évaluation de la politique conduite par les services déconcentrés. Le décret n° 89-403 du 2 juin 1989, qui a institué la délégation, confie en outre des attributions au délégué général.
+Les missions de la délégation générale à la langue française et aux langues de France sont fixées par l'article 7 du décret n° 2009-1393 du 11 novembre 2009, qui organise l'administration centrale du ministère de la culture, dans sa version en vigueur depuis le 2 janvier 2021. La délégation oriente et coordonne les politiques publiques relatives à l'emploi, à l'usage et à l'enrichissement de la langue française. Elle veille aussi à la place des langues de France dans les politiques culturelles. L'article 1er de l'arrêté du 17 novembre 2009 ajoute la maîtrise de la langue et l'évaluation de la politique conduite par les services déconcentrés. Le décret n° 89-403 du 2 juin 1989, qui a institué la délégation, confie en outre des attributions au délégué général. Le décret n° 96-602 du 3 juillet 1996 lui confie aussi un rôle auprès de la commission d'enrichissement de la langue française.
 
 ## Détail
 
@@ -27,6 +30,8 @@ Les missions de la délégation générale à la langue française et aux langue
 | DGLFLF-M8 | Le délégué général : être consulté sur la définition de la politique et le financement des actions menées par les différents départements ministériels dans les matières relevant de la compétence du conseil supérieur de la langue française | Décret n° 89-403 du 2 juin 1989, art. 8 | source 3 |
 | DGLFLF-M9 | Le délégué général : prendre toutes initiatives susceptibles de favoriser la mise en œuvre des actions recommandées par le conseil supérieur de la langue française | Décret n° 89-403 du 2 juin 1989, art. 9, al. 1 | source 4 |
 | DGLFLF-M10 | Le délégué général : veiller à renforcer la coordination des efforts en matière d'aménagement, enseignement et diffusion du français, tant dans les actions conduites par les administrations et les organismes publics et privés que dans celles menées au plan international pour le développement de l'usage du français | Décret n° 89-403 du 2 juin 1989, art. 9, al. 1 | source 4 |
+| DGLFLF-M11 | Le délégué général : préparer les travaux de la commission d'enrichissement de la langue française et pouvoir, à cette fin, constituer des groupes d'experts chargés d'inventorier les besoins de vocabulaire et de proposer des termes et expressions nouveaux avec leur définition ; saisir la commission de termes à examiner (art. 8) | Décret n° 96-602 du 3 juillet 1996, art. 4 | source 5 |
+| DGLFLF-M12 | Assurer le secrétariat de la commission d'enrichissement de la langue française et prendre en charge ses dépenses de fonctionnement | Décret n° 96-602 du 3 juillet 1996, art. 2 | source 6 |
 
 ## Points à vérifier
 
@@ -36,3 +41,4 @@ Les missions de la délégation générale à la langue française et aux langue
 - **Portée incertaine (M8 et M9)** : ces deux lignes renvoient au conseil supérieur de la langue française. Les articles 2 à 5 du décret de 1989, qui traitaient de ce conseil, sont abrogés depuis le 9 juin 2009, alors que les articles 1er, 8 et 9 restent en vigueur.
 - **Recoupements** : l'article 1er de l'arrêté reprend aussi les M1, M2, M3 et M5 ; la M7 précise la M4.
 - **Non repris en ligne séparée** : la présidence du groupe permanent de hauts fonctionnaires (article 6 du décret de 1989), l'information du délégué général sur les crédits et ses observations (article 8), sa participation à des comités (article 11) et le rapport annuel d'activité présenté conjointement avec le vice-président du conseil supérieur (article 12).
+- **M11 à M12** : le délégué général ou son représentant est aussi membre de cette commission (même décret, art. 2).

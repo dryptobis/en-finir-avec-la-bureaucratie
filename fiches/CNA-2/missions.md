@@ -5,11 +5,12 @@ annee_des_donnees: 2026
 sources:
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037523663
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000037523669
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000054715242
 ---
 
 ## Synthèse
 
-Les missions du Conseil national de l'alimentation sont fixées par l'article D. 824-2 du code de la consommation, dans sa version en vigueur depuis le 25 octobre 2018. Le Conseil est consulté sur la définition de la politique publique de l'alimentation et donne des avis. Il peut en particulier être consulté sur cinq grandes orientations, et pour le retour d'expérience après une crise alimentaire nationale. Il est placé auprès des ministres chargés de l'agriculture, de la santé, de l'environnement et de la consommation (article D. 824-1).
+Les missions du Conseil national de l'alimentation sont fixées par l'article D. 824-2 du code de la consommation, dans sa version en vigueur depuis le 25 octobre 2018, et par le III de l'article L. 1 du code rural et de la pêche maritime, dans sa version en vigueur depuis le 20 août 2026. Le Conseil est consulté sur la définition de la politique publique de l'alimentation et donne des avis. Il peut en particulier être consulté sur cinq grandes orientations, et pour le retour d'expérience après une crise alimentaire nationale. Le code rural lui confie aussi une participation à l'élaboration du programme national pour l'alimentation, une contribution au suivi de sa mise en œuvre et un rapport d'activité annuel. Il est placé auprès des ministres chargés de l'agriculture, de la santé, de l'environnement et de la consommation (article D. 824-1).
 
 ## Détail
 
@@ -23,6 +24,9 @@ Les missions du Conseil national de l'alimentation sont fixées par l'article D.
 | CNA-2-M6 | Consultation facultative : pouvoir, en particulier, être consulté sur les grandes orientations de la politique relative à la prévention des crises et à la communication sur les risques | Code de la consommation, art. D. 824-2, 5° | source 1 |
 | CNA-2-M7 | Consultation facultative : pouvoir être consulté pour contribuer au retour d'expérience à la suite de crises alimentaires d'ampleur nationale | Code de la consommation, art. D. 824-2, avant-dernier al. | source 1 |
 | CNA-2-M8 | Saisine facultative : pouvoir être saisi de toute question relevant de son domaine de compétence par le ministre chargé de l'agriculture, de la santé, de l'environnement ou de la consommation, par toute autre instance consultative placée auprès de l'Etat ou de l'un de ses établissements publics, par au moins un de ses collèges, à la majorité des deux tiers des membres qui le constituent, ou par son président | Code de la consommation, art. D. 824-2, dernier al. | source 1 |
+| CNA-2-M9 | Participer à l'élaboration du programme national pour l'alimentation, notamment par l'analyse des attentes de la société et par l'organisation de débats publics | Code rural et de la pêche maritime, art. L. 1, III | source 3 |
+| CNA-2-M10 | Contribuer au suivi de la mise en œuvre du programme national pour l'alimentation | Code rural et de la pêche maritime, art. L. 1, III | source 3 |
+| CNA-2-M11 | Remettre chaque année au Parlement et au Gouvernement son rapport d'activité, dans lequel il formule des propositions d'évolution de la politique de l'alimentation | Code rural et de la pêche maritime, art. L. 1, III | source 3 |
 
 ## Points à vérifier
 

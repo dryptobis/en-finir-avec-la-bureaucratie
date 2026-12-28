@@ -10,11 +10,13 @@ sources:
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425856
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425208
   - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047293515
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425202
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044425206
 ---
 
 ## Synthèse
 
-Les missions du Centre national de gestion sont fixées par l'article L. 453-1 du code général de la fonction publique et par le décret n° 2007-704 du 4 mai 2007. Le premier charge l'établissement de la gestion des personnels de direction de la fonction publique hospitalière, des directeurs des soins et des praticiens hospitaliers. L'article 2 du décret, dans sa version en vigueur depuis le 1er janvier 2026, détaille cette gestion et y ajoute des concours et des autorisations d'exercice de professions de santé. L'article 2-1 y ajoute la gestion des personnels enseignants et hospitaliers titulaires. L'établissement est placé sous la tutelle du ministre chargé de la santé.
+Les missions du Centre national de gestion sont fixées par l'article L. 453-1 du code général de la fonction publique et par le décret n° 2007-704 du 4 mai 2007. Le premier charge l'établissement de la gestion des personnels de direction de la fonction publique hospitalière, des directeurs des soins et des praticiens hospitaliers. L'article 2 du décret, dans sa version en vigueur depuis le 1er janvier 2026, détaille cette gestion et y ajoute des concours et des autorisations d'exercice de professions de santé. L'article 2-1 y ajoute la gestion des personnels enseignants et hospitaliers titulaires. Les deux codes le chargent aussi d'accompagner les personnes en recherche d'affectation et de leur verser l'allocation chômage. L'établissement est placé sous la tutelle du ministre chargé de la santé.
 
 ## Détail
 
@@ -47,6 +49,10 @@ Les missions du Centre national de gestion sont fixées par l'article L. 453-1 d
 | CNG-M25 | Rembourser aux établissements, aux administrations de l'Etat ou aux universités la rémunération des praticiens hospitaliers, des personnels enseignants et hospitaliers titulaires et des personnels de direction mis à disposition auprès des inspections générales interministérielles | Code général de la fonction publique, art. L. 453-6 | source 5 |
 | CNG-M26 | Établir, pour le fonctionnaire hospitalier placé en recherche d'affectation et après l'avoir consulté, un projet personnalisé d'évolution professionnelle ; lui garantir un suivi individualisé et régulier ainsi qu'un appui dans ses démarches pour retrouver un emploi | Code général de la fonction publique, art. L. 544-21 | source 6 |
 | CNG-M27 | Établir, pour le praticien hospitalier placé en recherche d'affectation et après l'avoir consulté, un projet personnalisé d'évolution professionnelle ; lui garantir un suivi individualisé et régulier ainsi qu'un appui dans ses démarches pour retrouver un emploi | Code de la santé publique, art. L. 6152-5-2, al. 2 et 3 | source 7 |
+| CNG-M28 | Verser l'allocation chômage mentionnée à l'article L. 5424-1 du code du travail aux fonctionnaires involontairement privés d'emploi au cours de leur recherche d'affectation, au lieu et place de leur dernier employeur | Code général de la fonction publique, art. L. 544-24, al. 2 | source 8 |
+| CNG-M29 | Verser les allocations chômage mentionnées à l'article L. 5424-1 du code du travail aux praticiens involontairement privés d'emploi au cours de leur recherche d'affectation, au lieu et place de leur dernier employeur | Code de la santé publique, art. L. 6152-5-2, al. 6 | source 7 |
+| CNG-M30 | Directeur général : adresser au fonctionnaire hospitalier en recherche d'affectation des propositions d'offres d'emploi public fermes et précises, correspondant à son grade et à son projet personnalisé d'évolution professionnelle et tenant compte de sa situation de famille et de son lieu de résidence habituel | Code général de la fonction publique, art. L. 544-22 | source 9 |
+| CNG-M31 | Directeur général : adresser au praticien hospitalier en recherche d'affectation des propositions d'offres d'emploi public fermes et précises, correspondant à son projet personnalisé d'évolution professionnelle et tenant compte de sa situation de famille et de son lieu de résidence habituel | Code de la santé publique, art. L. 6152-5-2, al. 4 | source 7 |
 
 ## Points à vérifier
 
@@ -54,6 +60,6 @@ Les missions du Centre national de gestion sont fixées par l'article L. 453-1 d
 - **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
 - **Qui exerce ces missions** : les articles 2 et 2-1 du décret les confient au directeur général du centre ; ces lignes commencent par « Directeur général ». Les autres lignes visent l'établissement lui-même.
 - **Numérotation** : les 5° et 9° de l'article 2 sont abrogés.
-- **Recoupements** : les M26 et M27 précisent la recherche d'affectation citée en M6 ; la M8 correspond au remboursement prévu par la première phrase de l'article L. 453-6, dont la M25 reprend la seconde.
-- **Non repris en ligne séparée** : la tenue des dossiers individuels et du système informatisé de gestion (article 2, 10° et 11°), le détail en sept points de l'article 2-1 (recrutement, nomination, secrétariat de la juridiction disciplinaire, dossiers, système de gestion, formation, consultants), la représentation de l'Etat devant les juridictions, et les renvois à des articles précis contenus dans les 1°, 17°, 18°, 20° et 24°.
+- **Recoupements** : les M26 à M31 précisent la recherche d'affectation citée en M6 ; la M8 correspond au remboursement prévu par la première phrase de l'article L. 453-6, dont la M25 reprend la seconde.
+- **Non repris en ligne séparée** : la nomination en surnombre d'une personne qui a reçu moins de trois offres (code général de la fonction publique, art. L. 544-23 ; code de la santé publique, art. L. 6152-5-2, al. 7), la tenue des dossiers individuels et du système informatisé de gestion (article 2, 10° et 11°), le détail en sept points de l'article 2-1 (recrutement, nomination, secrétariat de la juridiction disciplinaire, dossiers, système de gestion, formation, consultants), la représentation de l'Etat devant les juridictions, et les renvois à des articles précis contenus dans les 1°, 17°, 18°, 20° et 24°.
 - **Autres textes** : des articles du code de l'éducation et du code de la santé publique précisent ces tâches (concours d'internat, autorisations d'exercice, contrats d'engagement) ; ils ne sont pas repris.

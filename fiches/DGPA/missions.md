@@ -1,0 +1,50 @@
+---
+entite: DGPA
+bloc: missions
+annee_des_donnees: 2026
+sources:
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052155239
+  - https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000052155235
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982438
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982237
+  - https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000042982250
+---
+
+## Synthèse
+
+Les missions de la direction générale des patrimoines et de l'architecture sont fixées par l'article 3 du décret n° 2009-1393 du 11 novembre 2009, dans sa version en vigueur depuis le 1er septembre 2025. La direction générale définit, coordonne et évalue la politique de l'Etat en matière d'architecture, d'archives, de musées, de patrimoine archéologique, de monuments historiques et de sites patrimoniaux. L'article détaille la protection et la transmission des patrimoines (I), puis le droit applicable, le contrôle scientifique et technique, l'enseignement et la recherche (II), enfin l'animation des services déconcentrés et la tutelle (III). L'article 1er du même décret la classe dans l'administration centrale du ministère de la culture. Le code du patrimoine confie des missions à deux de ses services, pour les archives et les musées.
+
+## Détail
+
+| Mission | Contenu | Article qui la fixe | Source |
+|---|---|---|---|
+| DGPA-M1 | Définir, coordonner et évaluer la politique de l'Etat en matière d'architecture, d'archives, de musées, de patrimoine archéologique, de monuments historiques et de sites patrimoniaux, et de parcs et jardins | Décret n° 2009-1393 du 11 novembre 2009, art. 3, al. 1 | source 1 |
+| DGPA-M2 | Etre chargée de l'étude, de la protection, de la conservation, de la restauration, de la valorisation et de la transmission aux générations futures du patrimoine et des collections des musées, du patrimoine archéologique, des monuments historiques, dont les parcs et jardins, et des sites patrimoniaux, ainsi que des autres biens culturels, protégés au titre du code du patrimoine et du code de l'urbanisme pour leur intérêt historique, esthétique et culturel ; exercer ces mêmes compétences au titre des œuvres photographiques et du patrimoine ethnologique et immatériel | Décret n° 2009-1393 du 11 novembre 2009, art. 3, I, al. 1 | source 1 |
+| DGPA-M3 | Contribuer à l'enrichissement des collections publiques | Décret n° 2009-1393 du 11 novembre 2009, art. 3, I, al. 1 | source 1 |
+| DGPA-M4 | Définir, coordonner et évaluer l'action de l'Etat en matière de collecte, de conservation, de communication et de mise en valeur des archives publiques à des fins administratives, civiques, scientifiques et culturelles ; être chargée de la transmission aux générations futures du patrimoine archivistique | Décret n° 2009-1393 du 11 novembre 2009, art. 3, I, al. 2 | source 1 |
+| DGPA-M5 | Veiller à la sauvegarde des archives privées présentant, du point de vue de l'histoire, un intérêt public | Décret n° 2009-1393 du 11 novembre 2009, art. 3, I, al. 2 | source 1 |
+| DGPA-M6 | Favoriser la création architecturale et veiller à la promotion de la qualité architecturale et paysagère dans les espaces naturels et bâtis, s'agissant notamment des bâtiments de l'Etat et des organismes relevant du ministère ; soutenir la filière de l'architecture | Décret n° 2009-1393 du 11 novembre 2009, art. 3, I, al. 3 | source 1 |
+| DGPA-M7 | Elaborer, en lien avec le secrétariat général, les dispositions législatives et réglementaires relatives à la circulation des biens culturels, aux archives, aux musées, à l'archéologie, aux monuments historiques dont les parcs et jardins, aux sites patrimoniaux, à l'inventaire général du patrimoine culturel, à l'architecture et au cadre de vie, ainsi que celles régissant les professions relevant de ses domaines de compétence ; en coordonner l'application et veiller à leur mise en œuvre | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 1 | source 1 |
+| DGPA-M8 | Exercer le contrôle scientifique et technique de l'Etat sur les archives publiques et sur les archives privées protégées, sur les musées de France, sur les opérations archéologiques, sur les monuments historiques dont les parcs et jardins et les sites patrimoniaux ainsi que sur les opérations d'inventaire général du patrimoine culturel | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 2 | source 1 |
+| DGPA-M9 | Assurer la mise en œuvre des dispositions législatives et réglementaires qui lui confèrent une compétence d'inspection, d'avis ou d'autorisation au titre de la protection des patrimoines ou de la qualité architecturale ou paysagère | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 2 | source 1 |
+| DGPA-M10 | En lien avec la direction générale de la démocratie culturelle, des enseignements et de la recherche, contrôler, accompagner et coordonner l'activité scientifique, pédagogique et de recherche des établissements d'enseignement nationaux du patrimoine | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 3 | source 1 |
+| DGPA-M11 | En lien avec la direction générale de la démocratie culturelle, des enseignements et de la recherche, contribuer, dans son champ de compétence, à l'élaboration de la réglementation de l'enseignement supérieur en matière de patrimoine, d'architecture et de paysage, ainsi qu'à l'organisation et au développement de la recherche dans ce champ et à la valorisation de ses résultats | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 4 à 6 | source 1 |
+| DGPA-M12 | En lien avec la direction générale de la démocratie culturelle, des enseignements et de la recherche, contribuer, dans son champ de compétence, à la sensibilisation, au développement, à la participation et à la satisfaction des publics dans leur diversité, à l'organisation de la formation initiale, ainsi qu'à l'élaboration et à la mise en œuvre d'une politique d'insertion et de formation continue des professionnels | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 4, 7 et 8 | source 1 |
+| DGPA-M13 | Organiser la collecte, la production et la diffusion des données scientifiques, notamment sous forme numérique, dans ses domaines de compétence | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 9 | source 1 |
+| DGPA-M14 | Exercer le droit de préemption prévu par le code du patrimoine | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 10 | source 1 |
+| DGPA-M15 | Veiller et contribuer, dans son champ de compétence, à l'observation et au développement du marché de l'art, à l'observation du mécénat, en lien avec le secrétariat général, au suivi des questions sociales, économiques et fiscales intéressant les disciplines et les professions ainsi qu'à la concertation avec les professionnels concernés, et à l'analyse des modèles économiques des secteurs, notamment des opérateurs | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 11 à 15 | source 1 |
+| DGPA-M16 | Veiller et contribuer, en lien avec les ministères compétents, à la politique de l'Etat en matière de patrimoine mondial | Décret n° 2009-1393 du 11 novembre 2009, art. 3, II, al. 16 | source 1 |
+| DGPA-M17 | Assurer l'animation des services déconcentrés dans son champ de compétence et exercer la tutelle des organismes relevant de son périmètre | Décret n° 2009-1393 du 11 novembre 2009, art. 3, III | source 1 |
+| DGPA-M18 | Service interministériel des Archives de France : assurer le contrôle scientifique et technique sur les archives des services et établissements publics de l'Etat, des autres personnes morales de droit public et des organismes chargés d'un service public, sur les minutes et répertoires des officiers publics ou ministériels, et sur les archives des collectivités territoriales, de leurs établissements publics et groupements | Code du patrimoine, art. R. 212-2, al. 1 et 2 | source 3 |
+| DGPA-M19 | Service des musées de France : veiller à la présentation et à la conservation des œuvres mises en dépôt ; étudier et proposer les modifications de dépôts d'œuvres appartenant à l'Etat, dans l'intérêt d'une meilleure répartition de ces œuvres | Code du patrimoine, art. D. 423-12, al. 1 et 2 | source 4 |
+| DGPA-M20 | Service des musées de France : assurer le secrétariat du Conseil artistique des musées nationaux | Code du patrimoine, art. D. 422-8 | source 5 |
+
+## Points à vérifier
+
+- **Lecture des textes** : Légifrance refuse l'accès automatique. Les textes ont été lus dans les données ouvertes de la DILA, archive Freemium_legi_global_20261108-140000. Les adresses de la liste `sources` sont formées avec les identifiants lus dans cette archive. Cette archive s'arrête au 8 novembre 2026. Les textes publiés au Journal officiel de cette date au 27 décembre 2026 ont été parcourus par une recherche automatique des lois, décrets et articles de code cités ici ; les modifications qui touchent une mission sont signalées ci-dessous.
+- **Rédaction** : les missions reprennent les termes des textes, parfois abrégés ; le découpage en lignes est celui de cette fiche.
+- **Précision sur la M4** : l'action en matière d'archives s'exerce dans le cadre des orientations déterminées par le directeur général, délégué interministériel aux Archives de France.
+- **Non repris en ligne séparée** : la contribution à la gestion des ressources humaines, à la gestion budgétaire et au pilotage des opérations d'équipement (III), le directeur adjoint et la mission transversale (IV).
+- **Références** : dans chaque partie numérotée (I, II…), les alinéas sont comptés à partir de celui qui porte le numéro, tirets compris ; sans numéro de partie, ils sont comptés depuis le début de l'article.
+- **Modifications après le 8 novembre 2026** : une recherche en ligne le 27 décembre 2026 n'a pas trouvé de texte plus récent modifiant l'article cité ; Légifrance n'a pas pu être consulté pour le confirmer.
+- **M18 à M20** : le code nomme un service de la direction générale, indiqué en tête de ligne. L'assistance au Conseil constitutionnel pour ses archives (art. R.* 212-39 et R.* 212-47) n'est pas reprise.
